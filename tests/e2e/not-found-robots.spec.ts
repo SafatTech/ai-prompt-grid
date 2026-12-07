@@ -30,8 +30,10 @@ test.describe("404 robots meta", () => {
   test("missing guide slug has exactly one noindex robots meta", async ({
     request,
   }) => {
+    // Use a slug that is absent from content/ (not a draft). Draft guides are
+    // readable under `next dev`, so they return 200 in Playwright CI.
     const res = await request.get(
-      "/guides/how-to-keep-face-same-in-gemini-ai",
+      "/guides/definitely-not-a-real-guide-slug-robots-test",
     );
     expect(res.status()).toBe(404);
     const html = await res.text();
@@ -44,3 +46,4 @@ test.describe("404 robots meta", () => {
     );
   });
 });
+
