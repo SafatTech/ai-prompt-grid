@@ -27,6 +27,7 @@
     "db:upload-outfit-change": "tsx --env-file=.env.local scripts/upload-outfit-change-assets.ts",
     "db:upload-saree": "tsx --env-file=.env.local scripts/upload-saree-assets.ts",
     "db:upload-republic-day": "tsx --env-file=.env.local scripts/upload-republic-day-assets.ts",
+    "db:upload-new-year": "tsx --env-file=.env.local scripts/upload-new-year-assets.ts",
     "db:generate-blur-thumbs": "tsx --env-file=.env.local scripts/generate-blur-thumbs.ts",
     "db:backfill-image-focus": "tsx --env-file=.env.local scripts/backfill-image-focus.ts",
     "emails:build": "tsx scripts/build-email-templates.ts",

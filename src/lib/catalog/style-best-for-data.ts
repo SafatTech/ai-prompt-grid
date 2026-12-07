@@ -1496,4 +1496,80 @@ export const STYLE_BEST_FOR_DATA: Readonly<Record<string, StyleBestForEntry>> = 
     occasions: "Republic Day parent-and-child balcony parade portraits",
     worksWith: "one adult photo and one child photo (about 7 to 10)",
   },
+  "burj-khalifa-dubai-led-countdown-nye-women": {
+    occasions: "New Year burj khalifa led countdown portraits for women",
+    worksWith: "one clear photo of an adult woman",
+  },
+  "times-square-ball-drop-countdown-nye-men": {
+    occasions: "New Year times square ball drop portraits for men",
+    worksWith: "one clear photo of an adult man",
+  },
+  "mumbai-marine-drive-fireworks-couple-nye": {
+    occasions: "New Year marine drive queen's necklace couple portraits",
+    worksWith: "two clear adult photos (woman first, man second)",
+  },
+  "eiffel-tower-paris-new-year-crowd-nye-women": {
+    occasions: "New Year eiffel tower new year crowd portraits for women",
+    worksWith: "one clear photo of an adult woman",
+  },
+  "london-big-ben-thames-fireworks-nye-men": {
+    occasions: "New Year big ben thames fireworks portraits for men",
+    worksWith: "one clear photo of an adult man",
+  },
+  "sydney-harbour-bridge-opera-house-fireworks-couple": {
+    occasions: "New Year sydney harbour fireworks couple portraits",
+    worksWith: "two clear adult photos (woman first, man second)",
+  },
+  "couple-rooftop-fireworks-skyline-nye": {
+    occasions: "New Year couple rooftop fireworks skyline couple portraits",
+    worksWith: "two clear adult photos (woman first, man second)",
+  },
+  "gold-foil-balloons-sparklers-women": {
+    occasions: "New Year gold foil balloons and sparklers portraits for women",
+    worksWith: "one clear photo of an adult woman",
+  },
+  "black-suit-countdown-clock-men": {
+    occasions: "New Year black suit countdown clock portraits for men",
+    worksWith: "one clear photo of an adult man",
+  },
+  "couple-gold-confetti-spotlight-twirl-nye": {
+    occasions: "New Year gold confetti spotlight twirl couple portraits",
+    worksWith: "two clear adult photos (woman first, man second)",
+  },
+  "sequin-saree-nye-fireworks-women": {
+    occasions: "New Year emerald sequin saree fireworks portraits for women",
+    worksWith: "one clear photo of an adult woman",
+  },
+  "mens-light-trails-footbridge-overcoat-nye": {
+    occasions: "New Year light trails footbridge overcoat portraits for men",
+    worksWith: "one clear photo of an adult man",
+  },
+  "couple-sparkler-city-street-midnight": {
+    occasions: "New Year couple sparkler city street midnight couple portraits",
+    worksWith: "two clear adult photos (woman first, man second)",
+  },
+  "midnight-blue-nye-party-glam-women": {
+    occasions: "New Year midnight blue nye party glam portraits for women",
+    worksWith: "one clear photo of an adult woman",
+  },
+  "black-kurta-gold-waistcoat-nye-men": {
+    occasions: "New Year black kurta gold waistcoat portraits for men",
+    worksWith: "one clear photo of an adult man",
+  },
+  "couple-sky-lanterns-lakeside-midnight-nye": {
+    occasions: "New Year floating sky lanterns lakeside couple portraits",
+    worksWith: "two clear adult photos (woman first, man second)",
+  },
+  "womens-home-countdown-portrait-nye": {
+    occasions: "New Year rose-gold home countdown portraits for women",
+    worksWith: "one clear photo of an adult woman",
+  },
+  "mens-gold-tie-nye-party-hall": {
+    occasions: "New Year gold tie confetti ballroom portraits for men",
+    worksWith: "one clear photo of an adult man",
+  },
+  "couple-eastern-festive-midnight-balcony": {
+    occasions: "New Year eastern festive midnight balcony couple portraits",
+    worksWith: "two clear adult photos (woman first, man second)",
+  },
 };

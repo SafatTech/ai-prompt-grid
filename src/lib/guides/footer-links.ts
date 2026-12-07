@@ -37,6 +37,11 @@ const FOOTER_FESTIVAL_CANDIDATES: readonly {
     href: "/guides/republic-day-ai-photo-prompts",
     label: "Republic Day prompts",
   },
+  {
+    slug: "new-year-ai-photo-prompts",
+    href: "/guides/new-year-ai-photo-prompts",
+    label: "New Year prompts",
+  },
   { href: "/explore?q=Eid", label: "Eid prompts" },
   {
     slug: "halloween-ai-prompts-for-selfies",

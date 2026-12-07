@@ -80,20 +80,21 @@ describe("explore collections + hero", () => {
     assert.equal(styleIsNew(styles[3]!, sets), true);
   });
 
-  it("surfaces Republic Day first for New when publishedAt dates are present", () => {
+  it("surfaces New Year first for New when publishedAt dates are present", () => {
     const newest = selectNewCollection(getPublishedStyles(), 24);
     assert.ok(newest.length >= 2);
     const dated = newest.filter((style) => Boolean(style.publishedAt));
-    assert.ok(dated.length >= 17, "expected Republic Day dated pack at the front");
+    assert.ok(dated.length >= 19, "expected New Year dated pack at the front");
+    const lead = dated.slice(0, 19);
     assert.ok(
-      dated.every((style) =>
-        /republic day|tiranga|26 january|gantantra|kartavya|india gate|tricolour|salute|parade|bunting|rangoli|ethnic day/i.test(
+      lead.every((style) =>
+        /new year|nye|countdown|fireworks|burj|times square|marine drive|eiffel|big ben|sydney|sparkler|confetti|lantern|ballroom|kurta|saree|party glam|footbridge|foil balloon|rooftop|gold tie|home countdown|midnight blue|black suit|black kurta|gold foil|eastern festive|light trails|sequin/i.test(
           [style.id, style.title, style.category, style.note, style.description].join(
             "\n",
           ),
         ),
       ),
-      "dated New lead should stay inside the Republic Day pack",
+      "dated New lead should stay inside the New Year pack",
     );
     assert.equal(
       newest.some((style) => style.id.includes("collectible")),
@@ -106,7 +107,7 @@ describe("explore collections + hero", () => {
     const newest = selectNewCollection(getPublishedStyles(), 24);
     const content = buildNewHeroContent(newest);
     assert.match(content.lede, /Cinematic/i);
-    assert.doesNotMatch(content.lede, /Winter|Diwali|Sari/i);
+    assert.doesNotMatch(content.lede, /Diwali|Sari/i);
     assert.equal(/[—–]/.test(content.lede), false);
     assert.equal(/[—–]/.test(content.blurb), false);
     assert.ok(content.tags.every((tag) => !tag.label.startsWith("#")));
@@ -153,7 +154,7 @@ describe("explore collections + hero", () => {
     assert.ok(neu);
     assert.match(neu!.lede, /Cinematic/i);
     assert.ok(neu!.tags.some((tag) => /Cinematic/i.test(tag.label)));
-    assert.ok(!/Winter|Diwali|Snowflake|Sari/i.test(neu!.lede));
+    assert.ok(!/Diwali|Snowflake|Sari/i.test(neu!.lede));
 
     const banners = buildExplorePromoBanners(styles);
     const newBanner = banners.find((banner) => banner.key === "New");

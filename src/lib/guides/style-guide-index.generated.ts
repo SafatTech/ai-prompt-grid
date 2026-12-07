@@ -110,6 +110,18 @@ export const STYLE_GUIDE_CARDS: Readonly<Record<string, StyleGuideCardData>> = {
     hasRealImage: true,
     tags: ["Luxury Lifestyle", "Portraits"],
   },
+  "new-year-ai-photo-prompts": {
+    slug: "new-year-ai-photo-prompts",
+    title: "New Year 2027 AI Photo Prompts: Fireworks, Party & Couples",
+    description: "Copy-paste New Year 2027 AI photo editing prompts for Burj Khalifa, Times Square and other famous places, plus party looks that keep…",
+    category: "festivals",
+    imageUrl: "https://rbmirzmppbytorbhncxj.supabase.co/storage/v1/object/public/catalog-public/seed/catalog/editorial/result-364.webp",
+    imageAlt: "Burj Khalifa LED Countdown AI Photo Prompt: modest ivory gown on the fountain promenade with gold LED bands racing up the tower",
+    imageWidth: 1200,
+    imageHeight: 1489,
+    hasRealImage: true,
+    tags: ["New Year", "NYE", "Fireworks"],
+  },
   "outfit-change-ai-prompts": {
     slug: "outfit-change-ai-prompts",
     title: "Outfit Change AI Prompts: Change Your Dress in Any Photo",
@@ -335,6 +347,9 @@ export const STYLE_GUIDE_MEMBERSHIP: Readonly<Record<string, readonly string[]>>
   "black-gold-border-saree-flower-steps": [
     "saree-ai-photo-prompts",
   ],
+  "black-kurta-gold-waistcoat-nye-men": [
+    "new-year-ai-photo-prompts",
+  ],
   "black-shalwar-kameez-outfit-change-men": [
     "outfit-change-ai-prompts",
   ],
@@ -344,6 +359,9 @@ export const STYLE_GUIDE_MEMBERSHIP: Readonly<Record<string, readonly string[]>>
   "black-suit-city-night-ai-photo-prompt-for-men": [
     "outfit-change-ai-prompts",
     "stylish-ai-photo-prompts",
+  ],
+  "black-suit-countdown-clock-men": [
+    "new-year-ai-photo-prompts",
   ],
   "black-suit-lobby-luxury-ai-photo-prompt-for-men": [
     "luxury-lifestyle-ai-photo-prompts",
@@ -363,6 +381,9 @@ export const STYLE_GUIDE_MEMBERSHIP: Readonly<Record<string, readonly string[]>>
   ],
   "bridal-sharara": [
     "wedding-dress-ai-photo-prompts",
+  ],
+  "burj-khalifa-dubai-led-countdown-nye-women": [
+    "new-year-ai-photo-prompts",
   ],
   "businessman-lifestyle-lounge-ai-photo-prompt": [
     "luxury-lifestyle-ai-photo-prompts",
@@ -453,11 +474,17 @@ export const STYLE_GUIDE_MEMBERSHIP: Readonly<Record<string, readonly string[]>>
   "couple-christmas-market-night-stroll": [
     "trending-christmas-ai-photo-editing-prompts-gemini",
   ],
+  "couple-eastern-festive-midnight-balcony": [
+    "new-year-ai-photo-prompts",
+  ],
   "couple-eastern-twinning-outfit-change": [
     "outfit-change-ai-prompts",
   ],
   "couple-foggy-road-walk-one-shawl-winter-ai-photo-prompt": [
     "winter-ai-photo-prompts",
+  ],
+  "couple-gold-confetti-spotlight-twirl-nye": [
+    "new-year-ai-photo-prompts",
   ],
   "couple-matching-black-outfits-change": [
     "outfit-change-ai-prompts",
@@ -465,8 +492,17 @@ export const STYLE_GUIDE_MEMBERSHIP: Readonly<Record<string, readonly string[]>>
   "couple-matching-christmas-pajamas-by-tree": [
     "trending-christmas-ai-photo-editing-prompts-gemini",
   ],
+  "couple-rooftop-fireworks-skyline-nye": [
+    "new-year-ai-photo-prompts",
+  ],
+  "couple-sky-lanterns-lakeside-midnight-nye": [
+    "new-year-ai-photo-prompts",
+  ],
   "couple-snowy-cabin-window-christmas": [
     "trending-christmas-ai-photo-editing-prompts-gemini",
+  ],
+  "couple-sparkler-city-street-midnight": [
+    "new-year-ai-photo-prompts",
   ],
   "couple-string-lights-doorway-christmas": [
     "trending-christmas-ai-photo-editing-prompts-gemini",
@@ -577,6 +613,9 @@ export const STYLE_GUIDE_MEMBERSHIP: Readonly<Record<string, readonly string[]>>
   "eid-family-frame-merge-two-photos-prompt-gemini-family": [
     "how-to-merge-two-photos-in-gemini",
   ],
+  "eiffel-tower-paris-new-year-crowd-nye-women": [
+    "new-year-ai-photo-prompts",
+  ],
   "elegant-gothic-vampire-portrait": [
     "halloween-ai-prompts-for-selfies",
   ],
@@ -618,6 +657,9 @@ export const STYLE_GUIDE_MEMBERSHIP: Readonly<Record<string, readonly string[]>>
   ],
   "funny-everyday-pet": [
     "halloween-ai-prompts-for-selfies",
+  ],
+  "gold-foil-balloons-sparklers-women": [
+    "new-year-ai-photo-prompts",
   ],
   "golden-bouquet-glow": [
     "diwali-couple-ai-photo-editing-prompts",
@@ -710,6 +752,9 @@ export const STYLE_GUIDE_MEMBERSHIP: Readonly<Record<string, readonly string[]>>
   "linkedin-photo-clean-up-ai-prompt-gemini-keep-outfit": [
     "gemini-headshot-cv-photo-prompts",
   ],
+  "london-big-ben-thames-fireworks-nye-men": [
+    "new-year-ai-photo-prompts",
+  ],
   "long-coat-snowfall-winter-ai-photo-prompt-girls": [
     "winter-ai-photo-prompts",
   ],
@@ -758,6 +803,15 @@ export const STYLE_GUIDE_MEMBERSHIP: Readonly<Record<string, readonly string[]>>
   "mens-christmas-photoshoot-dark-suit-gift-boxes": [
     "trending-christmas-ai-photo-editing-prompts-gemini",
   ],
+  "mens-gold-tie-nye-party-hall": [
+    "new-year-ai-photo-prompts",
+  ],
+  "mens-light-trails-footbridge-overcoat-nye": [
+    "new-year-ai-photo-prompts",
+  ],
+  "midnight-blue-nye-party-glam-women": [
+    "new-year-ai-photo-prompts",
+  ],
   "midnight-glove-noir": [
     "halloween-ai-prompts-for-selfies",
   ],
@@ -785,6 +839,9 @@ export const STYLE_GUIDE_MEMBERSHIP: Readonly<Record<string, readonly string[]>>
   ],
   "mountain-viewpoint-trip-merge-two-photos-prompt-gemini-couple": [
     "how-to-merge-two-photos-in-gemini",
+  ],
+  "mumbai-marine-drive-fireworks-couple-nye": [
+    "new-year-ai-photo-prompts",
   ],
   "navy-blazer-linkedin-profile-picture-prompt-gemini": [
     "gemini-headshot-cv-photo-prompts",
@@ -925,6 +982,9 @@ export const STYLE_GUIDE_MEMBERSHIP: Readonly<Record<string, readonly string[]>>
     "how-to-merge-two-photos-in-gemini",
     "trending-ai-photo-prompts-for-boys",
   ],
+  "sequin-saree-nye-fireworks-women": [
+    "new-year-ai-photo-prompts",
+  ],
   "shadowed-saree-noir": [
     "diwali-couple-ai-photo-editing-prompts",
     "outfit-change-ai-prompts",
@@ -987,8 +1047,14 @@ export const STYLE_GUIDE_MEMBERSHIP: Readonly<Record<string, readonly string[]>>
   "sunrise-terrace-salute-women": [
     "republic-day-ai-photo-prompts",
   ],
+  "sydney-harbour-bridge-opera-house-fireworks-couple": [
+    "new-year-ai-photo-prompts",
+  ],
   "teal-sequin-glam-saree-velvet-curtain": [
     "saree-ai-photo-prompts",
+  ],
+  "times-square-ball-drop-countdown-nye-men": [
+    "new-year-ai-photo-prompts",
   ],
   "travel-fashion-bouquet": [
     "diwali-couple-ai-photo-editing-prompts",
@@ -1049,6 +1115,9 @@ export const STYLE_GUIDE_MEMBERSHIP: Readonly<Record<string, readonly string[]>>
   ],
   "white-wedding-gown": [
     "wedding-dress-ai-photo-prompts",
+  ],
+  "womens-home-countdown-portrait-nye": [
+    "new-year-ai-photo-prompts",
   ],
   "womens-studio-christmas-photoshoot-red-backdrop": [
     "trending-christmas-ai-photo-editing-prompts-gemini",

@@ -293,6 +293,26 @@ export const moodSchema = z.enum([
   "Warm indoor living-room light",
   "Warm indoor school-hall light",
   "Warm late-afternoon gold",
+
+  "Black and gold festive formal",
+  "Bright gold celebration",
+  "Cool midnight cyan and amber trails",
+  "Dubai midnight gold",
+  "Emerald midnight fireworks",
+  "Harbour midnight jewel-tone reflections",
+  "Jewel-tone midnight balcony",
+  "London midnight navy and gold",
+  "Midnight fireworks indigo and gold",
+  "Midnight gold formal",
+  "Midnight sapphire glam",
+  "Mumbai midnight sea glow and gold",
+  "Neon midnight red and gold",
+  "Paris winter midnight amber",
+  "Soft gold home night",
+  "Sparkler gold street midnight",
+  "Spotlight gold on deep black",
+  "Warm gold ballroom",
+  "Warm lantern glow under a starry night",
 ]);
 
 export const backgroundSchema = z.enum([
@@ -654,6 +674,26 @@ export const backgroundSchema = z.enum([
   "An indoor school function hall with rows of plain chairs, a simple stage edge, and bunches of plain saffron, white and green balloons at the back, no logos, no crests, no signage, no flags, and no uniforms with badges",
   "An upper residential balcony with a simple rail, looking toward a distant generic street civic parade kept far away and softly detailed, with balloons or bunting only as tiny distant colour, no named road, no readable signage, no landmarks, and no military or police units",
   "Mid-morning home courtyard steps with pale stone or painted cement, a quiet verandah wall, and open daylight, no kites, no rangoli as the hook, no diyas and no signage",
+
+  "A cozy living room at night with warm lamps, a sofa, a small cluster of unlettered gold balloons, and a TV in the soft background showing an analog-style countdown clock near midnight with no readable year typography, no channel logos, no fireplace, no Christmas tree, no snow and no gifts",
+  "A dark empty stage with a single warm white spotlight beam from above, a glossy black floor with soft reflections, and a storm of gold confetti falling through the beam, no audience, no banners, no signage and no landmarks",
+  "A generic city street at midnight with softly lit pavement, warm shop-window bokeh without readable signage, and street lights, no famous landmarks, no market stalls, no diyas, no marigold garlands and no Christmas decorations",
+  "A generic pedestrian footbridge over a wide city road at midnight, long-exposure streaks of red, white and amber traffic light trails flowing below, soft city-light bokeh in the distance, no famous landmarks, no skyline landmark, no signage and no readable text",
+  "A grand New Year's Eve ballroom with crystal chandeliers, gold drapery, a polished dance floor, softly blurred dressed tables without glassware in focus, and gold confetti in the air and on the floor, no countdown clock, no signage and no landmarks",
+  "A grand indoor New Year's Eve party hall with crystal chandeliers, unlettered gold balloon clusters, falling gold confetti and warm bokeh lights, no signage or landmarks",
+  "A luxury hotel atrium with a huge unbranded analog wall clock showing nearly midnight, warm marble, gold trim and soft party-light bokeh, no signage, no year typography and no famous landmarks",
+  "A polished hotel terrace at midnight with a stone balustrade, warm terrace lanterns, and gold-silver fireworks bursting over a generic unidentifiable city skyline, no landmarks, no city names and no signage",
+  "A private residential balcony at midnight with a simple iron or stone railing, warm string lights, distant generic city-light bokeh and a few far-off fireworks, no rooftop party furniture, no rain, no identifiable skyline or landmarks, no signage",
+  "A private rooftop terrace at midnight with a generic unidentifiable city skyline, gold and silver fireworks bursting in the sky, and warm string lights along a plain parapet, no landmarks, no city names and no signage",
+  "A still mountain lake at midnight under a starry sky with hundreds of plain unlettered warm glowing paper sky lanterns rising and mirrored in the water, dark pine silhouettes along the shore and a thin low mist, no fireworks, no sparklers, no diyas, no marigolds and no signage",
+  "An indoor banquet foyer decorated for New Year's Eve with unlettered gold balloon clusters, warm wall sconces and a polished floor, no diyas, no courtyard, no mandap, no signage and no landmarks",
+  "An indoor party corner with physical gold foil number balloons arranged as 2 0 2 7 as real props, plus gold and champagne balloon garlands against a dark elegant backdrop, no cake, no children's styling, no typographic overlay and no signage",
+  "Downtown Dubai fountain promenade at midnight with the Burj Khalifa rising huge behind her, its true tapering three-wing silhouette and spire lit by gold LED light bands racing up the tower as a countdown glow with no numerals or lettering, gold fireworks climbing the spire, warm lit fountain jets and a softly blurred crowd of small distant adults, no readable signage, no logos",
+  "Marine Drive sea wall promenade in Mumbai at midnight, the long curved bay of the Queen's Necklace glowing behind them as a sweeping arc of golden streetlights along the curve, the Arabian Sea on one side with gold and silver fireworks bursting over the water, slightly damp pavement reflecting the lights, a crowd of small distant adults along the sea wall, no readable signage, no logos",
+  "The Champ de Mars in Paris at midnight in winter with the Eiffel Tower rising behind her, the tower simply lit in a steady warm golden amber glow with no sparkling, flickering or flashing lights on it, soft gold fireworks blooming in the sky around the tower, bare winter trees, a large crowd of small distant adults in winter coats along the lawn and paths, no readable signage, no logos",
+  "The Sydney Harbour waterfront promenade at midnight with the Harbour Bridge arch and the Opera House sails across the water behind them, bursts of gold, magenta and silver fireworks above the bridge, their colors reflected on the dark harbour water, small ferry and boat lights on the water, a crowd of small distant adults along the railing, no readable signage, no logos",
+  "The Thames embankment in London at midnight in winter, Big Ben's Elizabeth Tower lit warm gold behind him with its clock face glowing and both hands at twelve o'clock, the London Eye lit to one side, gold and white fireworks bursting over the river with reflections on the water, a crowd of small distant adults in winter coats along the embankment, no readable signage, no logos",
+  "Times Square, New York at midnight in winter, a packed crowd of small distant adults in winter coats, the glowing crystal New Year's ball at the top of its pole high behind him, towering walls of abstract unlettered neon light panels in saturated red, blue and gold with no readable words, logos or brand marks, a few pieces of gold confetti drifting down, faint cold breath in the air",
 ]);
 
 export const ratioSchema = z.enum(["4:5 Portrait", "1:1 Square", "9:16 Story"]);

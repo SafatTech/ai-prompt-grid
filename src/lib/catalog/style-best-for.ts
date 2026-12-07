@@ -46,6 +46,10 @@ const GUIDE_OCCASIONS: Readonly<Record<string, readonly string[]>> = {
     "Republic Day portraits",
     "26 January tiranga looks",
   ],
+  "new-year-ai-photo-prompts": [
+    "New Year portraits",
+    "NYE fireworks and countdown looks",
+  ],
   "how-to-merge-two-photos-in-gemini": ["Two-photo merges"],
 };
 
