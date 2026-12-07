@@ -204,8 +204,10 @@ export function SeasonBanner({
   const stripStyles = pickStripStyles(imageStyles, matchedStyles, bandIds, 5);
   const chips = season.chips ?? [];
   const exploreHref = `/explore?q=${encodeURIComponent(season.ctaCategoryQuery)}`;
-  const ctaLabel =
-    seasonStyleCount > 0
+  const primaryHref = season.ctaGuide ?? exploreHref;
+  const ctaLabel = season.ctaGuide
+    ? `Read the ${season.heroChip} guide`
+    : seasonStyleCount > 0
       ? `See ${seasonStyleCount} ${season.heroChip} prompts`
       : `Browse ${season.heroChip} prompts`;
 
@@ -254,7 +256,7 @@ export function SeasonBanner({
         <h2 id="home-season-heading">{season.title}</h2>
         <p className="home-season-desc">{season.body}</p>
         <div className="home-season-btns">
-          <Link href={exploreHref} className="home-season-btn home-season-btn--primary">
+          <Link href={primaryHref} className="home-season-btn home-season-btn--primary">
             {ctaLabel}
           </Link>
           <Link href={exploreHref} className="home-season-btn home-season-btn--outline">

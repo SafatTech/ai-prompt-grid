@@ -317,11 +317,15 @@ describe("New Year guide content", () => {
     const frontmatter = guide.slice(0, guide.indexOf("\n---", 4));
     assert.match(
       frontmatter,
-      /ogImage:\s*\n\s*url: "[^"]*\/result-364\.webp"/,
+      /ogImage:\s*\n\s*url: "[^"]*\/result-335\.webp"/,
     );
     assert.match(
       frontmatter,
-      /heroImage:\s*\n\s*url: "[^"]*\/result-364\.webp"/,
+      /heroImage:\s*\n\s*url: "[^"]*\/result-335\.webp"/,
+    );
+    assert.match(
+      frontmatter,
+      /alt: "Couple Rooftop Fireworks Skyline AI Photo Prompt/,
     );
   });
 
