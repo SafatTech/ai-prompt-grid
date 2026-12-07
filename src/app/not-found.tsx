@@ -4,6 +4,10 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Page not found",
   description: "That page does not exist. Browse styles or return home.",
+  // Clear root-layout robots (`index, follow` / googleBot) so the 404
+  // response keeps only Next's automatic `<meta name="robots" content="noindex">`.
+  // Setting an explicit noindex here would stack a second robots meta.
+  robots: null,
 };
 
 export default function NotFound() {
