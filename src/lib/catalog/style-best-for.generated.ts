@@ -218,6 +218,10 @@ export const STYLE_BEST_FOR: Readonly<Record<string, StyleBestForEntry>> = {
     occasions: "Saree portraits, party saree edits, Editorial portraits",
     worksWith: "solo portrait, half or three-quarter body photo",
   },
+  "black-kurta-gold-waistcoat-nye-men": {
+    occasions: "New Year portraits, NYE fireworks and countdown looks, Editorial portraits",
+    worksWith: "solo portrait, half or three-quarter body photo",
+  },
   "black-shalwar-kameez-outfit-change-men": {
     occasions: "Outfit change edits, Editorial portraits, portfolio shots",
     worksWith: "solo portrait, half or three-quarter body photo",
@@ -229,6 +233,10 @@ export const STYLE_BEST_FOR: Readonly<Record<string, StyleBestForEntry>> = {
   "black-suit-city-night-ai-photo-prompt-for-men": {
     occasions: "Outfit change edits, Stylish Instagram portraits, LinkedIn",
     worksWith: "solo headshot or selfie",
+  },
+  "black-suit-countdown-clock-men": {
+    occasions: "New Year portraits, NYE fireworks and countdown looks, Editorial portraits",
+    worksWith: "solo portrait, half or three-quarter body photo",
   },
   "black-suit-lobby-luxury-ai-photo-prompt-for-men": {
     occasions: "Luxury lifestyle edits, Outfit change edits, LinkedIn",
@@ -260,6 +268,10 @@ export const STYLE_BEST_FOR: Readonly<Record<string, StyleBestForEntry>> = {
   },
   "bridal-sharara": {
     occasions: "Wedding, bridal looks, Editorial portraits",
+    worksWith: "solo portrait, half or three-quarter body photo",
+  },
+  "burj-khalifa-dubai-led-countdown-nye-women": {
+    occasions: "New Year portraits, NYE fireworks and countdown looks, Editorial portraits",
     worksWith: "solo portrait, half or three-quarter body photo",
   },
   "businessman-lifestyle-lounge-ai-photo-prompt": {
@@ -370,6 +382,14 @@ export const STYLE_BEST_FOR: Readonly<Record<string, StyleBestForEntry>> = {
     occasions: "80s retro trends, vintage Instagram posts, Two-photo merges",
     worksWith: "two separate portraits (family or couple merge)",
   },
+  "community-flag-hoist-salute-men": {
+    occasions: "Republic Day portraits, 26 January tiranga looks, Editorial portraits",
+    worksWith: "solo portrait, half or full body photo",
+  },
+  "community-hall-tricolour-bunting-women": {
+    occasions: "Republic Day portraits, 26 January tiranga looks, Editorial portraits",
+    worksWith: "solo portrait, half or full body photo",
+  },
   "cool-editorial-low-angle-ai-photo-prompt-for-men": {
     occasions: "Stylish Instagram portraits, Editorial portraits, portfolio shots",
     worksWith: "solo portrait, half or three-quarter body photo",
@@ -386,8 +406,16 @@ export const STYLE_BEST_FOR: Readonly<Record<string, StyleBestForEntry>> = {
     occasions: "Anime-style edits, stylized portraits, Two-photo merges",
     worksWith: "two separate portraits (family or couple merge)",
   },
+  "couple-balcony-parade-viewing": {
+    occasions: "Republic Day portraits, 26 January tiranga looks, Couple portraits",
+    worksWith: "two separate portraits (family or couple merge)",
+  },
   "couple-christmas-market-night-stroll": {
     occasions: "Christmas, holiday Instagram posts, holiday cards",
+    worksWith: "two separate portraits (family or couple merge)",
+  },
+  "couple-eastern-festive-midnight-balcony": {
+    occasions: "New Year portraits, NYE fireworks and countdown looks, Couple portraits",
     worksWith: "two separate portraits (family or couple merge)",
   },
   "couple-eastern-twinning-outfit-change": {
@@ -398,6 +426,10 @@ export const STYLE_BEST_FOR: Readonly<Record<string, StyleBestForEntry>> = {
     occasions: "Winter portraits, snow looks, Couple portraits",
     worksWith: "two separate portraits (family or couple merge)",
   },
+  "couple-gold-confetti-spotlight-twirl-nye": {
+    occasions: "New Year portraits, NYE fireworks and countdown looks, Couple portraits",
+    worksWith: "two separate portraits (family or couple merge)",
+  },
   "couple-matching-black-outfits-change": {
     occasions: "Outfit change edits, Couple portraits, Instagram posts",
     worksWith: "two separate portraits (family or couple merge)",
@@ -406,17 +438,41 @@ export const STYLE_BEST_FOR: Readonly<Record<string, StyleBestForEntry>> = {
     occasions: "Christmas, holiday Instagram posts, holiday cards",
     worksWith: "two separate portraits (family or couple merge)",
   },
+  "couple-rooftop-fireworks-skyline-nye": {
+    occasions: "New Year portraits, NYE fireworks and countdown looks, Couple portraits",
+    worksWith: "two separate portraits (family or couple merge)",
+  },
+  "couple-sky-lanterns-lakeside-midnight-nye": {
+    occasions: "New Year portraits, NYE fireworks and countdown looks, Winter portraits",
+    worksWith: "two separate portraits (family or couple merge)",
+  },
   "couple-snowy-cabin-window-christmas": {
     occasions: "Christmas, holiday Instagram posts, holiday cards",
+    worksWith: "two separate portraits (family or couple merge)",
+  },
+  "couple-sparkler-city-street-midnight": {
+    occasions: "New Year portraits, NYE fireworks and countdown looks, Couple portraits",
     worksWith: "two separate portraits (family or couple merge)",
   },
   "couple-string-lights-doorway-christmas": {
     occasions: "Christmas, holiday Instagram posts, holiday cards",
     worksWith: "two separate portraits (family or couple merge)",
   },
+  "couple-terrace-tiranga-balloons": {
+    occasions: "Republic Day portraits, 26 January tiranga looks, Couple portraits",
+    worksWith: "two separate portraits (family or couple merge)",
+  },
+  "couple-tricolour-rangoli-courtyard": {
+    occasions: "Republic Day portraits, 26 January tiranga looks, Couple portraits",
+    worksWith: "two separate portraits (family or couple merge)",
+  },
   "couple-wedding-outfits": {
     occasions: "Wedding, bridal looks, Couple portraits",
     worksWith: "two separate portraits (family or couple merge)",
+  },
+  "courtyard-tricolour-flowers-women": {
+    occasions: "Republic Day portraits, 26 January tiranga looks, Editorial portraits",
+    worksWith: "solo portrait, half or full body photo",
   },
   "cozy-dream-room": {
     occasions: "Travel edits, vacation posts",
@@ -586,6 +642,10 @@ export const STYLE_BEST_FOR: Readonly<Record<string, StyleBestForEntry>> = {
     occasions: "Two-photo merges, Family or group posts, Editorial portraits",
     worksWith: "two separate portraits (family or couple merge)",
   },
+  "eiffel-tower-paris-new-year-crowd-nye-women": {
+    occasions: "New Year portraits, NYE fireworks and countdown looks, Winter portraits",
+    worksWith: "solo portrait, half or three-quarter body photo",
+  },
   "elegant-gothic-vampire-portrait": {
     occasions: "Halloween, costume posts",
     worksWith: "solo portrait, half or three-quarter body photo",
@@ -621,6 +681,10 @@ export const STYLE_BEST_FOR: Readonly<Record<string, StyleBestForEntry>> = {
   "family-lakshmi-puja-photo": {
     occasions: "Diwali, festive Instagram posts, Family or group posts",
     worksWith: "family group photo",
+  },
+  "family-parade-on-tv-living-room": {
+    occasions: "Republic Day portraits, 26 January tiranga looks, Family or group posts",
+    worksWith: "two separate portraits (family or couple merge)",
   },
   "fantasy-druid-forest-ai-photo-prompt": {
     occasions: "Social portraits, Instagram posts",
@@ -676,6 +740,10 @@ export const STYLE_BEST_FOR: Readonly<Record<string, StyleBestForEntry>> = {
   },
   "glass-tower-climber-night-hero-ai-photo-prompt": {
     occasions: "Editorial portraits, portfolio shots",
+    worksWith: "solo portrait, half or three-quarter body photo",
+  },
+  "gold-foil-balloons-sparklers-women": {
+    occasions: "New Year portraits, NYE fireworks and countdown looks, Editorial portraits",
     worksWith: "solo portrait, half or three-quarter body photo",
   },
   "golden-aura-anime-fighter-ai-photo-prompt": {
@@ -770,6 +838,10 @@ export const STYLE_BEST_FOR: Readonly<Record<string, StyleBestForEntry>> = {
     occasions: "Stylish Instagram portraits, Winter portraits, snow looks",
     worksWith: "solo portrait, half or three-quarter body photo",
   },
+  "india-gate-dusk-portrait-men": {
+    occasions: "Republic Day portraits, 26 January tiranga looks, Editorial portraits",
+    worksWith: "solo portrait, half or full body photo",
+  },
   "intimate-cinematic-portrait": {
     occasions: "Editorial portraits, portfolio shots",
     worksWith: "solo portrait, half or three-quarter body photo",
@@ -789,6 +861,10 @@ export const STYLE_BEST_FOR: Readonly<Record<string, StyleBestForEntry>> = {
   "kanjivaram-silk-saree-carved-stone-colonnade": {
     occasions: "Saree portraits, party saree edits, Editorial portraits",
     worksWith: "solo portrait, half or three-quarter body photo",
+  },
+  "kartavya-path-parade-boulevard-couple": {
+    occasions: "Republic Day portraits, 26 January tiranga looks, Couple portraits",
+    worksWith: "two separate portraits (family or couple merge)",
   },
   "kids-astronaut-space-ai-photo-prompt": {
     occasions: "Editorial portraits, portfolio shots",
@@ -837,6 +913,10 @@ export const STYLE_BEST_FOR: Readonly<Record<string, StyleBestForEntry>> = {
   "linkedin-photo-clean-up-ai-prompt-gemini-keep-outfit": {
     occasions: "LinkedIn, CV headshots",
     worksWith: "solo headshot or selfie",
+  },
+  "london-big-ben-thames-fireworks-nye-men": {
+    occasions: "New Year portraits, NYE fireworks and countdown looks, Winter portraits",
+    worksWith: "solo portrait, half or three-quarter body photo",
   },
   "long-coat-snowfall-winter-ai-photo-prompt-girls": {
     occasions: "Winter portraits, snow looks, Editorial portraits",
@@ -914,6 +994,18 @@ export const STYLE_BEST_FOR: Readonly<Record<string, StyleBestForEntry>> = {
     occasions: "Christmas, holiday Instagram posts, holiday cards",
     worksWith: "solo portrait, half or three-quarter body photo",
   },
+  "mens-gold-tie-nye-party-hall": {
+    occasions: "New Year portraits, NYE fireworks and countdown looks, Editorial portraits",
+    worksWith: "solo portrait, half or three-quarter body photo",
+  },
+  "mens-light-trails-footbridge-overcoat-nye": {
+    occasions: "New Year portraits, NYE fireworks and countdown looks, Editorial portraits",
+    worksWith: "solo portrait, half or three-quarter body photo",
+  },
+  "midnight-blue-nye-party-glam-women": {
+    occasions: "New Year portraits, NYE fireworks and countdown looks, Editorial portraits",
+    worksWith: "solo portrait, half or three-quarter body photo",
+  },
   "midnight-glove-noir": {
     occasions: "Editorial portraits, portfolio shots",
     worksWith: "clear solo selfie",
@@ -978,6 +1070,10 @@ export const STYLE_BEST_FOR: Readonly<Record<string, StyleBestForEntry>> = {
     occasions: "Two-photo merges, Winter portraits, snow looks",
     worksWith: "two separate portraits (family or couple merge)",
   },
+  "mumbai-marine-drive-fireworks-couple-nye": {
+    occasions: "New Year portraits, NYE fireworks and countdown looks, Couple portraits",
+    worksWith: "two separate portraits (family or couple merge)",
+  },
   "navy-blazer-linkedin-profile-picture-prompt-gemini": {
     occasions: "LinkedIn, CV headshots",
     worksWith: "solo headshot or selfie",
@@ -997,6 +1093,14 @@ export const STYLE_BEST_FOR: Readonly<Record<string, StyleBestForEntry>> = {
   "nikkah-dress": {
     occasions: "Wedding, bridal looks",
     worksWith: "solo portrait, half or three-quarter body photo",
+  },
+  "office-ethnic-day-kurta-men": {
+    occasions: "Republic Day portraits, 26 January tiranga looks, Editorial portraits",
+    worksWith: "solo portrait, half or full body photo",
+  },
+  "office-ethnic-day-saree-women": {
+    occasions: "Republic Day portraits, 26 January tiranga looks, Editorial portraits",
+    worksWith: "solo portrait, half or full body photo",
   },
   "old-money-aesthetic-portrait-ai-photo-prompt": {
     occasions: "Luxury lifestyle edits, Editorial portraits, portfolio shots",
@@ -1021,6 +1125,22 @@ export const STYLE_BEST_FOR: Readonly<Record<string, StyleBestForEntry>> = {
   "oversized-hoodie-cargo-streetwear-outfit-change": {
     occasions: "Outfit change edits, Editorial portraits, portfolio shots",
     worksWith: "solo portrait, half or three-quarter body photo",
+  },
+  "parent-child-balcony-parade": {
+    occasions: "Republic Day portraits, 26 January tiranga looks, Editorial portraits",
+    worksWith: "two separate portraits (family or couple merge)",
+  },
+  "parent-child-school-function-hall": {
+    occasions: "Republic Day portraits, 26 January tiranga looks, Editorial portraits",
+    worksWith: "two separate portraits (family or couple merge)",
+  },
+  "parent-child-terrace-kites": {
+    occasions: "Republic Day portraits, 26 January tiranga looks, Editorial portraits",
+    worksWith: "two separate portraits (family or couple merge)",
+  },
+  "park-tiranga-balloons-men": {
+    occasions: "Republic Day portraits, 26 January tiranga looks, Editorial portraits",
+    worksWith: "solo portrait, half or full body photo",
   },
   "party-lehenga-outfit-change": {
     occasions: "Outfit change edits, Wedding, bridal looks",
@@ -1142,6 +1262,10 @@ export const STYLE_BEST_FOR: Readonly<Record<string, StyleBestForEntry>> = {
     occasions: "Anime-style edits, stylized portraits, Family or group posts",
     worksWith: "group photo with every face visible",
   },
+  "rooftop-tricolour-kites-women": {
+    occasions: "Republic Day portraits, 26 January tiranga looks, Editorial portraits",
+    worksWith: "solo portrait, half or full body photo",
+  },
   "rose-gold-tissue-silk-saree-marble-studio": {
     occasions: "Saree portraits, party saree edits, Editorial portraits",
     worksWith: "solo portrait, half or three-quarter body photo",
@@ -1169,6 +1293,10 @@ export const STYLE_BEST_FOR: Readonly<Record<string, StyleBestForEntry>> = {
   "separate-photos-couple": {
     occasions: "Christmas, holiday cards, Diwali",
     worksWith: "two separate portraits (family or couple merge)",
+  },
+  "sequin-saree-nye-fireworks-women": {
+    occasions: "New Year portraits, NYE fireworks and countdown looks, Editorial portraits",
+    worksWith: "solo portrait, half or three-quarter body photo",
   },
   "shadowed-saree-noir": {
     occasions: "Outfit change edits",
@@ -1290,6 +1418,10 @@ export const STYLE_BEST_FOR: Readonly<Record<string, StyleBestForEntry>> = {
     occasions: "Travel edits, vacation posts",
     worksWith: "clear solo selfie",
   },
+  "sunrise-terrace-salute-women": {
+    occasions: "Republic Day portraits, 26 January tiranga looks, Editorial portraits",
+    worksWith: "solo portrait, half or full body photo",
+  },
   "sunset-city-game-loading-screen-ai-prompt": {
     occasions: "Anime-style edits, stylized portraits, Couple portraits",
     worksWith: "two separate portraits (family or couple merge)",
@@ -1297,6 +1429,10 @@ export const STYLE_BEST_FOR: Readonly<Record<string, StyleBestForEntry>> = {
   "superhero-squad-group-ai-photo-prompt": {
     occasions: "Family or group posts, Editorial portraits, portfolio shots",
     worksWith: "group photo with every face visible",
+  },
+  "sydney-harbour-bridge-opera-house-fireworks-couple": {
+    occasions: "New Year portraits, NYE fireworks and countdown looks, Couple portraits",
+    worksWith: "two separate portraits (family or couple merge)",
   },
   "tactical-hero-agent-ai-photo-prompt": {
     occasions: "Anime-style edits, stylized portraits",
@@ -1308,6 +1444,10 @@ export const STYLE_BEST_FOR: Readonly<Record<string, StyleBestForEntry>> = {
   },
   "teal-sequin-glam-saree-velvet-curtain": {
     occasions: "Saree portraits, party saree edits, Editorial portraits",
+    worksWith: "solo portrait, half or three-quarter body photo",
+  },
+  "times-square-ball-drop-countdown-nye-men": {
+    occasions: "New Year portraits, NYE fireworks and countdown looks, Winter portraits",
     worksWith: "solo portrait, half or three-quarter body photo",
   },
   "travel-fashion-bouquet": {
@@ -1400,6 +1540,10 @@ export const STYLE_BEST_FOR: Readonly<Record<string, StyleBestForEntry>> = {
   },
   "wild-west-frontier-cowboy-ai-photo-prompt": {
     occasions: "Stylish Instagram portraits",
+    worksWith: "solo portrait, half or three-quarter body photo",
+  },
+  "womens-home-countdown-portrait-nye": {
+    occasions: "New Year portraits, NYE fireworks and countdown looks, Christmas",
     worksWith: "solo portrait, half or three-quarter body photo",
   },
   "womens-studio-christmas-photoshoot-red-backdrop": {

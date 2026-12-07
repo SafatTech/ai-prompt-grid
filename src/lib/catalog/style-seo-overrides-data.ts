@@ -1417,4 +1417,308 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
     ],
     relatedStyleIds: ["parent-child-school-function-hall", "couple-balcony-parade-viewing", "family-parade-on-tv-living-room"],
   },
+  "burj-khalifa-dubai-led-countdown-nye-women": {
+    title: "Burj Khalifa LED Countdown AI Prompt (New Year)",
+    h1: "Burj Khalifa LED Countdown AI Photo Prompt",
+    description: "A Burj Khalifa LED countdown AI photo prompt: modest evening look in the Dubai fountain promenade, gold tower lights, fireworks. Free to copy, keeps.",
+    guideLinks: [
+      {
+        href: "/guides/new-year-ai-photo-prompts",
+        label: "New Year AI Photo Prompts",
+      },
+      {
+        href: "/guides/luxury-lifestyle-ai-photo-prompts",
+        label: "Luxury Lifestyle AI Photo Prompts",
+      },
+    ],
+    relatedStyleIds: ["eiffel-tower-paris-new-year-crowd-nye-women", "gold-foil-balloons-sparklers-women", "times-square-ball-drop-countdown-nye-men"],
+  },
+  "times-square-ball-drop-countdown-nye-men": {
+    title: "Times Square Ball Drop AI Prompt (New Year)",
+    h1: "Times Square Ball Drop AI Photo Prompt",
+    description: "A Times Square ball drop AI photo prompt: winter coat, glowing ball high above a packed midnight crowd and neon. Free to copy and paste, keeps your face.",
+    guideLinks: [
+      {
+        href: "/guides/new-year-ai-photo-prompts",
+        label: "New Year AI Photo Prompts",
+      },
+      {
+        href: "/guides/winter-ai-photo-prompts",
+        label: "Winter AI Photo Prompts",
+      },
+    ],
+    relatedStyleIds: ["london-big-ben-thames-fireworks-nye-men", "black-suit-countdown-clock-men", "burj-khalifa-dubai-led-countdown-nye-women"],
+  },
+  "mumbai-marine-drive-fireworks-couple-nye": {
+    title: "Marine Drive Queen's Necklace AI Prompt (New Year)",
+    h1: "Marine Drive Queen's Necklace AI Photo Prompt",
+    description: "A Marine Drive Queen's Necklace New Year couple photo prompt: Mumbai sea wall, glowing curve, fireworks over the sea. Upload two photos; both faces stay.",
+    guideLinks: [
+      {
+        href: "/guides/new-year-ai-photo-prompts",
+        label: "New Year AI Photo Prompts",
+      },
+      {
+        href: "/guides/how-to-merge-two-photos-in-gemini",
+        label: "Merge two photos",
+      },
+    ],
+    relatedStyleIds: ["sydney-harbour-bridge-opera-house-fireworks-couple", "couple-rooftop-fireworks-skyline-nye", "burj-khalifa-dubai-led-countdown-nye-women"],
+  },
+  "eiffel-tower-paris-new-year-crowd-nye-women": {
+    title: "Eiffel Tower New Year Crowd AI Prompt (New Year)",
+    h1: "Eiffel Tower New Year Crowd AI Photo Prompt",
+    description: "An Eiffel Tower New Year crowd AI photo prompt: winter coat on the Champ de Mars, tower softly lit, gold fireworks above. Free to copy and paste, keeps.",
+    guideLinks: [
+      {
+        href: "/guides/new-year-ai-photo-prompts",
+        label: "New Year AI Photo Prompts",
+      },
+      {
+        href: "/guides/winter-ai-photo-prompts",
+        label: "Winter AI Photo Prompts",
+      },
+    ],
+    relatedStyleIds: ["burj-khalifa-dubai-led-countdown-nye-women", "gold-foil-balloons-sparklers-women", "times-square-ball-drop-countdown-nye-men"],
+  },
+  "london-big-ben-thames-fireworks-nye-men": {
+    title: "Big Ben Thames Fireworks AI Prompt (New Year)",
+    h1: "Big Ben Thames Fireworks AI Photo Prompt",
+    description: "A Big Ben Thames fireworks AI photo prompt: winter peacoat, glowing clock face at midnight, London Eye and fireworks. Free to copy and paste, keeps.",
+    guideLinks: [
+      {
+        href: "/guides/new-year-ai-photo-prompts",
+        label: "New Year AI Photo Prompts",
+      },
+      {
+        href: "/guides/winter-ai-photo-prompts",
+        label: "Winter AI Photo Prompts",
+      },
+    ],
+    relatedStyleIds: ["times-square-ball-drop-countdown-nye-men", "black-suit-countdown-clock-men", "burj-khalifa-dubai-led-countdown-nye-women"],
+  },
+  "sydney-harbour-bridge-opera-house-fireworks-couple": {
+    title: "Sydney Harbour Fireworks AI Prompt (New Year)",
+    h1: "Sydney Harbour Fireworks AI Photo Prompt",
+    description: "A Sydney Harbour fireworks New Year couple photo prompt: Harbour Bridge and Opera House, colors reflected on the water. Upload two photos; both faces stay.",
+    guideLinks: [
+      {
+        href: "/guides/new-year-ai-photo-prompts",
+        label: "New Year AI Photo Prompts",
+      },
+      {
+        href: "/guides/how-to-merge-two-photos-in-gemini",
+        label: "Merge two photos",
+      },
+    ],
+    relatedStyleIds: ["mumbai-marine-drive-fireworks-couple-nye", "couple-rooftop-fireworks-skyline-nye", "burj-khalifa-dubai-led-countdown-nye-women"],
+  },
+  "couple-rooftop-fireworks-skyline-nye": {
+    title: "Couple Rooftop Fireworks Skyline AI Prompt (New Year)",
+    h1: "Couple Rooftop Fireworks Skyline AI Photo Prompt",
+    description: "A New Year couple photo prompt: formal rooftop portrait under fireworks over a generic skyline. Upload two photos; both faces stay.",
+    guideLinks: [
+      {
+        href: "/guides/new-year-ai-photo-prompts",
+        label: "New Year AI Photo Prompts",
+      },
+      {
+        href: "/guides/how-to-merge-two-photos-in-gemini",
+        label: "Merge two photos",
+      },
+    ],
+    relatedStyleIds: ["mumbai-marine-drive-fireworks-couple-nye", "sydney-harbour-bridge-opera-house-fireworks-couple", "burj-khalifa-dubai-led-countdown-nye-women"],
+  },
+  "gold-foil-balloons-sparklers-women": {
+    title: "Gold Foil Balloons and Sparklers AI Prompt (New Year)",
+    h1: "Gold Foil Balloons and Sparklers AI Photo Prompt",
+    description: "A gold foil balloons and sparklers AI photo prompt: modest gold dress, real foil balloons, lit sparklers. Free to copy and paste, keeps your face.",
+    guideLinks: [
+      {
+        href: "/guides/new-year-ai-photo-prompts",
+        label: "New Year AI Photo Prompts",
+      },
+      {
+        href: "/guides/stylish-ai-photo-prompts",
+        label: "Stylish AI Photo Prompts",
+      },
+    ],
+    relatedStyleIds: ["burj-khalifa-dubai-led-countdown-nye-women", "eiffel-tower-paris-new-year-crowd-nye-women", "times-square-ball-drop-countdown-nye-men"],
+  },
+  "black-suit-countdown-clock-men": {
+    title: "Black Suit Countdown Clock AI Prompt (New Year)",
+    h1: "Black Suit Countdown Clock AI Photo Prompt",
+    description: "A black suit countdown clock AI photo prompt: tuxedo in a hotel atrium with a huge analog clock almost at midnight. Free to copy and paste, keeps your.",
+    guideLinks: [
+      {
+        href: "/guides/new-year-ai-photo-prompts",
+        label: "New Year AI Photo Prompts",
+      },
+      {
+        href: "/guides/stylish-ai-photo-prompts",
+        label: "Stylish AI Photo Prompts",
+      },
+    ],
+    relatedStyleIds: ["times-square-ball-drop-countdown-nye-men", "london-big-ben-thames-fireworks-nye-men", "burj-khalifa-dubai-led-countdown-nye-women"],
+  },
+  "couple-gold-confetti-spotlight-twirl-nye": {
+    title: "Gold Confetti Spotlight Twirl AI Prompt (New Year)",
+    h1: "Gold Confetti Spotlight Twirl AI Photo Prompt",
+    description: "A gold confetti spotlight twirl New Year couple photo prompt: mid-twirl on a dark stage, falling gold confetti, flaring gown. Upload two photos; both.",
+    guideLinks: [
+      {
+        href: "/guides/new-year-ai-photo-prompts",
+        label: "New Year AI Photo Prompts",
+      },
+      {
+        href: "/guides/how-to-merge-two-photos-in-gemini",
+        label: "Merge two photos",
+      },
+    ],
+    relatedStyleIds: ["mumbai-marine-drive-fireworks-couple-nye", "sydney-harbour-bridge-opera-house-fireworks-couple", "burj-khalifa-dubai-led-countdown-nye-women"],
+  },
+  "sequin-saree-nye-fireworks-women": {
+    title: "Emerald Sequin Saree Fireworks AI Prompt (New Year)",
+    h1: "Emerald Sequin Saree Fireworks AI Photo Prompt",
+    description: "An emerald sequin saree New Year fireworks AI photo prompt: all-over sequin saree on a hotel terrace under midnight fireworks. Free to copy, keeps your.",
+    guideLinks: [
+      {
+        href: "/guides/new-year-ai-photo-prompts",
+        label: "New Year AI Photo Prompts",
+      },
+      {
+        href: "/guides/saree-ai-photo-prompts",
+        label: "Sari AI Photo Prompts",
+      },
+    ],
+    relatedStyleIds: ["burj-khalifa-dubai-led-countdown-nye-women", "eiffel-tower-paris-new-year-crowd-nye-women", "times-square-ball-drop-countdown-nye-men"],
+  },
+  "mens-light-trails-footbridge-overcoat-nye": {
+    title: "Light Trails Footbridge Overcoat AI Prompt (New Year)",
+    h1: "Light Trails Footbridge Overcoat AI Photo Prompt",
+    description: "A light trails footbridge overcoat New Year AI photo prompt: dark overcoat, walking in motion, long-exposure traffic trails below. Free to copy, keeps.",
+    guideLinks: [
+      {
+        href: "/guides/new-year-ai-photo-prompts",
+        label: "New Year AI Photo Prompts",
+      },
+      {
+        href: "/guides/stylish-ai-photo-prompts",
+        label: "Stylish AI Photo Prompts",
+      },
+    ],
+    relatedStyleIds: ["times-square-ball-drop-countdown-nye-men", "london-big-ben-thames-fireworks-nye-men", "burj-khalifa-dubai-led-countdown-nye-women"],
+  },
+  "couple-sparkler-city-street-midnight": {
+    title: "Couple Sparkler City Street Midnight AI Prompt (New Year)",
+    h1: "Couple Sparkler City Street Midnight AI Photo Prompt",
+    description: "A New Year couple photo prompt: midnight city-street walk with sparklers, generic bokeh, no landmarks. Upload two photos; both faces stay.",
+    guideLinks: [
+      {
+        href: "/guides/new-year-ai-photo-prompts",
+        label: "New Year AI Photo Prompts",
+      },
+      {
+        href: "/guides/how-to-merge-two-photos-in-gemini",
+        label: "Merge two photos",
+      },
+    ],
+    relatedStyleIds: ["mumbai-marine-drive-fireworks-couple-nye", "sydney-harbour-bridge-opera-house-fireworks-couple", "burj-khalifa-dubai-led-countdown-nye-women"],
+  },
+  "midnight-blue-nye-party-glam-women": {
+    title: "Midnight Blue NYE Party Glam AI Prompt (New Year)",
+    h1: "Midnight Blue NYE Party Glam AI Photo Prompt",
+    description: "A midnight blue NYE party glam AI photo prompt: modest sequin satin gown, chandelier hall, falling confetti. Free to copy and paste, keeps your face.",
+    guideLinks: [
+      {
+        href: "/guides/new-year-ai-photo-prompts",
+        label: "New Year AI Photo Prompts",
+      },
+      {
+        href: "/guides/stylish-ai-photo-prompts",
+        label: "Stylish AI Photo Prompts",
+      },
+    ],
+    relatedStyleIds: ["burj-khalifa-dubai-led-countdown-nye-women", "eiffel-tower-paris-new-year-crowd-nye-women", "times-square-ball-drop-countdown-nye-men"],
+  },
+  "black-kurta-gold-waistcoat-nye-men": {
+    title: "Black Kurta Gold Waistcoat AI Prompt (New Year)",
+    h1: "Black Kurta Gold Waistcoat AI Photo Prompt",
+    description: "A black kurta gold waistcoat New Year AI photo prompt: festive formal portrait in a banquet foyer. Free to copy and paste, keeps your face.",
+    guideLinks: [
+      {
+        href: "/guides/new-year-ai-photo-prompts",
+        label: "New Year AI Photo Prompts",
+      },
+      {
+        href: "/guides/stylish-ai-photo-prompts",
+        label: "Stylish AI Photo Prompts",
+      },
+    ],
+    relatedStyleIds: ["times-square-ball-drop-countdown-nye-men", "london-big-ben-thames-fireworks-nye-men", "burj-khalifa-dubai-led-countdown-nye-women"],
+  },
+  "couple-sky-lanterns-lakeside-midnight-nye": {
+    title: "Floating Sky Lanterns Lakeside AI Prompt (New Year)",
+    h1: "Floating Sky Lanterns Lakeside AI Photo Prompt",
+    description: "A floating sky lanterns lakeside New Year couple photo prompt: warm coats, glowing lanterns rising over a still lake. Upload two photos; both faces stay.",
+    guideLinks: [
+      {
+        href: "/guides/new-year-ai-photo-prompts",
+        label: "New Year AI Photo Prompts",
+      },
+      {
+        href: "/guides/how-to-merge-two-photos-in-gemini",
+        label: "Merge two photos",
+      },
+    ],
+    relatedStyleIds: ["mumbai-marine-drive-fireworks-couple-nye", "sydney-harbour-bridge-opera-house-fireworks-couple", "burj-khalifa-dubai-led-countdown-nye-women"],
+  },
+  "womens-home-countdown-portrait-nye": {
+    title: "Rose-Gold Home Countdown AI Prompt (New Year)",
+    h1: "Rose-Gold Home Countdown AI Photo Prompt",
+    description: "A rose-gold home countdown AI photo prompt: sequin blouse at home, analog countdown clock on a TV, no Christmas styling. Free to copy, keeps your face.",
+    guideLinks: [
+      {
+        href: "/guides/new-year-ai-photo-prompts",
+        label: "New Year AI Photo Prompts",
+      },
+      {
+        href: "/guides/stylish-ai-photo-prompts",
+        label: "Stylish AI Photo Prompts",
+      },
+    ],
+    relatedStyleIds: ["burj-khalifa-dubai-led-countdown-nye-women", "eiffel-tower-paris-new-year-crowd-nye-women", "times-square-ball-drop-countdown-nye-men"],
+  },
+  "mens-gold-tie-nye-party-hall": {
+    title: "Gold Tie Confetti Ballroom AI Prompt (New Year)",
+    h1: "Gold Tie Confetti Ballroom AI Photo Prompt",
+    description: "A gold tie confetti ballroom New Year AI photo prompt: black suit, shiny gold tie, chandelier ballroom, gold confetti. Free to copy, keeps your face.",
+    guideLinks: [
+      {
+        href: "/guides/new-year-ai-photo-prompts",
+        label: "New Year AI Photo Prompts",
+      },
+      {
+        href: "/guides/stylish-ai-photo-prompts",
+        label: "Stylish AI Photo Prompts",
+      },
+    ],
+    relatedStyleIds: ["times-square-ball-drop-countdown-nye-men", "london-big-ben-thames-fireworks-nye-men", "burj-khalifa-dubai-led-countdown-nye-women"],
+  },
+  "couple-eastern-festive-midnight-balcony": {
+    title: "Eastern Festive Midnight Balcony AI Prompt (New Year)",
+    h1: "Eastern Festive Midnight Balcony AI Photo Prompt",
+    description: "A New Year couple photo prompt in modest South Asian festive wear on a private midnight balcony. Upload two photos; both faces stay.",
+    guideLinks: [
+      {
+        href: "/guides/new-year-ai-photo-prompts",
+        label: "New Year AI Photo Prompts",
+      },
+      {
+        href: "/guides/stylish-ai-photo-prompts",
+        label: "Stylish AI Photo Prompts",
+      },
+    ],
+    relatedStyleIds: ["mumbai-marine-drive-fireworks-couple-nye", "sydney-harbour-bridge-opera-house-fireworks-couple", "burj-khalifa-dubai-led-countdown-nye-women"],
+  },
 };

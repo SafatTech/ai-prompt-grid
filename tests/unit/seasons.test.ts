@@ -41,6 +41,23 @@ describe("activeSeason shortest-window preference", () => {
     assert.equal(activeSeason(atKarachiNoon("2026-12-27"))?.id, "new-year-2027");
     assert.equal(activeSeason(atKarachiNoon("2027-01-03"))?.id, "new-year-2027");
     assert.equal(activeSeason(atKarachiNoon("2027-01-04"))?.id, "wedding-2026-b");
+
+    const nye = SEASONS.find((s) => s.id === "new-year-2027");
+    assert.ok(nye);
+    assert.equal(nye.ctaGuide, "/guides/new-year-ai-photo-prompts");
+    assert.doesNotMatch(nye.eyebrow, /[\u2013\u2014]/);
+    assert.doesNotMatch(nye.title, /[\u2013\u2014]/);
+    assert.doesNotMatch(nye.body, /[\u2013\u2014]/);
+    assert.doesNotMatch(nye.body, /family/i);
+    assert.ok(nye.chips?.length);
+    assert.ok(
+      nye.chips!.every((chip) => !/family/i.test(chip.label)),
+    );
+    assert.deepEqual(nye.styleSlugs, [
+      "burj-khalifa-dubai-led-countdown-nye-women",
+      "couple-rooftop-fireworks-skyline-nye",
+      "black-suit-countdown-clock-men",
+    ]);
   });
 
   it("picks Republic Day over the wider wedding window on Jan 15-27 2027", () => {
