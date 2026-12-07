@@ -46,10 +46,6 @@ Use it when your storefront needs warmer lifestyle context than a marketplace wh
         href: "/guides/stylish-ai-photo-prompts",
         label: "Stylish AI Photo Prompts",
       },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
-      },
     ],
     relatedStyleIds: ["pure-white-packshot", "editorial-flat-lay", "soft-daylight-lifestyle"],
   },
@@ -73,10 +69,6 @@ It works well as the first frame in a set: white packshot for search grids, then
         href: "/guides/stylish-ai-photo-prompts",
         label: "Stylish AI Photo Prompts",
       },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
-      },
     ],
     relatedStyleIds: ["soft-daylight-lifestyle", "editorial-flat-lay", "pure-white-packshot"],
   },
@@ -99,10 +91,6 @@ Use it when you sell goods that photograph well from above: skincare, stationery
       {
         href: "/guides/stylish-ai-photo-prompts",
         label: "Stylish AI Photo Prompts",
-      },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
       },
     ],
     relatedStyleIds: ["pure-white-packshot", "soft-daylight-lifestyle", "editorial-flat-lay"],
@@ -182,10 +170,6 @@ Who it is for: nightlife creators, musicians, and fashion testers who want city 
       {
         href: "/guides/stylish-ai-photo-prompts",
         label: "Stylish AI Photo Prompts",
-      },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
       },
     ],
     relatedStyleIds: [
@@ -772,10 +756,6 @@ Who it is for: boys and men who want a viral foggy-road winter edit with hoodie 
         href: "/guides/winter-ai-photo-prompts",
         label: "Winter AI Photo Prompts",
       },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
-      },
     ],
     relatedStyleIds: [
       "snowfall-chai-winter-ai-photo-prompt-boys",
@@ -804,10 +784,6 @@ Who it is for: men who want a foggy roadside chai dhaba portrait in a leather ja
       {
         href: "/guides/winter-ai-photo-prompts",
         label: "Winter AI Photo Prompts",
-      },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
       },
     ],
     relatedStyleIds: [
@@ -838,10 +814,6 @@ Who it is for: men who want a kurta-and-pashmina snowy pine portrait rather than
         href: "/guides/winter-ai-photo-prompts",
         label: "Winter AI Photo Prompts",
       },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
-      },
     ],
     relatedStyleIds: [
       "snowy-valley-winter-ai-photo-prompt-boys",
@@ -871,10 +843,6 @@ Who it is for: girls who want a pastel snowfall aesthetic edit rather than a dar
         href: "/guides/winter-ai-photo-prompts",
         label: "Winter AI Photo Prompts",
       },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
-      },
     ],
     relatedStyleIds: [
       "long-coat-snowfall-winter-ai-photo-prompt-girls",
@@ -903,10 +871,6 @@ Who it is for: women who want a foggy dusk street coat portrait rather than a pa
       {
         href: "/guides/winter-ai-photo-prompts",
         label: "Winter AI Photo Prompts",
-      },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
       },
     ],
     relatedStyleIds: [
@@ -970,10 +934,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
         href: "/guides/winter-ai-photo-prompts",
         label: "Winter AI Photo Prompts",
       },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
-      },
     ],
     relatedStyleIds: [
       "pastel-coat-beanie-snowfall-winter-ai-photo-prompt-girls",
@@ -989,10 +949,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
       {
         href: "/guides/saree-ai-photo-prompts",
         label: "Sari AI Photo Prompts",
-      },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
       },
     ],
     relatedStyleIds: [
@@ -1010,10 +966,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
         href: "/guides/saree-ai-photo-prompts",
         label: "Sari AI Photo Prompts",
       },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
-      },
     ],
     relatedStyleIds: [
       "sage-organza-saree-ivy-terrace",
@@ -1029,10 +981,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
       {
         href: "/guides/saree-ai-photo-prompts",
         label: "Sari AI Photo Prompts",
-      },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
       },
     ],
     relatedStyleIds: [
@@ -1050,10 +998,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
         href: "/guides/saree-ai-photo-prompts",
         label: "Sari AI Photo Prompts",
       },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
-      },
     ],
     relatedStyleIds: [
       "black-gold-border-saree-flower-steps",
@@ -1069,10 +1013,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
       {
         href: "/guides/saree-ai-photo-prompts",
         label: "Sari AI Photo Prompts",
-      },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
       },
     ],
     relatedStyleIds: [
@@ -1090,10 +1030,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
         href: "/guides/saree-ai-photo-prompts",
         label: "Sari AI Photo Prompts",
       },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
-      },
     ],
     relatedStyleIds: [
       "blush-organza-potli-saree-garden-patio",
@@ -1109,10 +1045,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
       {
         href: "/guides/saree-ai-photo-prompts",
         label: "Sari AI Photo Prompts",
-      },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
       },
     ],
     relatedStyleIds: [
@@ -1130,10 +1062,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
         href: "/guides/saree-ai-photo-prompts",
         label: "Sari AI Photo Prompts",
       },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
-      },
     ],
     relatedStyleIds: [
       "champagne-pallu-flare-saree-palace-hall",
@@ -1149,10 +1077,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
       {
         href: "/guides/saree-ai-photo-prompts",
         label: "Sari AI Photo Prompts",
-      },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
       },
     ],
     relatedStyleIds: [
@@ -1170,10 +1094,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
         href: "/guides/saree-ai-photo-prompts",
         label: "Sari AI Photo Prompts",
       },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
-      },
     ],
     relatedStyleIds: [
       "black-banarasi-pallu-saree-vintage-living-room",
@@ -1189,10 +1109,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
       {
         href: "/guides/saree-ai-photo-prompts",
         label: "Sari AI Photo Prompts",
-      },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
       },
     ],
     relatedStyleIds: [
@@ -1210,10 +1126,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
         href: "/guides/saree-ai-photo-prompts",
         label: "Sari AI Photo Prompts",
       },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
-      },
     ],
     relatedStyleIds: [
       "kanjivaram-silk-saree-carved-stone-colonnade",
@@ -1229,10 +1141,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
       {
         href: "/guides/saree-ai-photo-prompts",
         label: "Sari AI Photo Prompts",
-      },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
       },
     ],
     relatedStyleIds: [
@@ -1250,10 +1158,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
         href: "/guides/saree-ai-photo-prompts",
         label: "Sari AI Photo Prompts",
       },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
-      },
     ],
     relatedStyleIds: [
       "teal-sequin-glam-saree-velvet-curtain",
@@ -1269,10 +1173,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
       {
         href: "/guides/saree-ai-photo-prompts",
         label: "Sari AI Photo Prompts",
-      },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
       },
     ],
     relatedStyleIds: [
@@ -1290,10 +1190,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
         href: "/guides/saree-ai-photo-prompts",
         label: "Sari AI Photo Prompts",
       },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
-      },
     ],
     relatedStyleIds: [
       "black-banarasi-pallu-saree-vintage-living-room",
@@ -1309,10 +1205,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
       {
         href: "/guides/saree-ai-photo-prompts",
         label: "Sari AI Photo Prompts",
-      },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
       },
     ],
     relatedStyleIds: [
@@ -1330,10 +1222,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
         href: "/guides/republic-day-ai-photo-prompts",
         label: "Republic Day AI Photo Prompts",
       },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
-      },
     ],
     relatedStyleIds: ["rooftop-tricolour-kites-women", "courtyard-tricolour-flowers-women", "office-ethnic-day-saree-women"],
   },
@@ -1345,10 +1233,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
       {
         href: "/guides/republic-day-ai-photo-prompts",
         label: "Republic Day AI Photo Prompts",
-      },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
       },
     ],
     relatedStyleIds: ["park-tiranga-balloons-men", "community-flag-hoist-salute-men", "india-gate-dusk-portrait-men"],
@@ -1362,10 +1246,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
         href: "/guides/republic-day-ai-photo-prompts",
         label: "Republic Day AI Photo Prompts",
       },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
-      },
     ],
     relatedStyleIds: ["couple-terrace-tiranga-balloons", "couple-balcony-parade-viewing", "kartavya-path-parade-boulevard-couple"],
   },
@@ -1377,10 +1257,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
       {
         href: "/guides/republic-day-ai-photo-prompts",
         label: "Republic Day AI Photo Prompts",
-      },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
       },
     ],
     relatedStyleIds: ["couple-balcony-parade-viewing", "parent-child-balcony-parade", "couple-tricolour-rangoli-courtyard"],
@@ -1394,10 +1270,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
         href: "/guides/republic-day-ai-photo-prompts",
         label: "Republic Day AI Photo Prompts",
       },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
-      },
     ],
     relatedStyleIds: ["sunrise-terrace-salute-women", "parent-child-terrace-kites", "courtyard-tricolour-flowers-women"],
   },
@@ -1409,10 +1281,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
       {
         href: "/guides/republic-day-ai-photo-prompts",
         label: "Republic Day AI Photo Prompts",
-      },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
       },
     ],
     relatedStyleIds: ["office-ethnic-day-kurta-men", "couple-terrace-tiranga-balloons", "community-flag-hoist-salute-men"],
@@ -1426,10 +1294,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
         href: "/guides/republic-day-ai-photo-prompts",
         label: "Republic Day AI Photo Prompts",
       },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
-      },
     ],
     relatedStyleIds: ["sunrise-terrace-salute-women", "community-hall-tricolour-bunting-women", "courtyard-tricolour-flowers-women"],
   },
@@ -1441,10 +1305,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
       {
         href: "/guides/republic-day-ai-photo-prompts",
         label: "Republic Day AI Photo Prompts",
-      },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
       },
     ],
     relatedStyleIds: ["couple-tricolour-rangoli-courtyard", "couple-balcony-parade-viewing", "park-tiranga-balloons-men"],
@@ -1458,10 +1318,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
         href: "/guides/republic-day-ai-photo-prompts",
         label: "Republic Day AI Photo Prompts",
       },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
-      },
     ],
     relatedStyleIds: ["india-gate-dusk-portrait-men", "office-ethnic-day-kurta-men", "sunrise-terrace-salute-women"],
   },
@@ -1473,10 +1329,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
       {
         href: "/guides/republic-day-ai-photo-prompts",
         label: "Republic Day AI Photo Prompts",
-      },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
       },
     ],
     relatedStyleIds: ["sunrise-terrace-salute-women", "community-hall-tricolour-bunting-women", "couple-tricolour-rangoli-courtyard"],
@@ -1490,10 +1342,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
         href: "/guides/republic-day-ai-photo-prompts",
         label: "Republic Day AI Photo Prompts",
       },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
-      },
     ],
     relatedStyleIds: ["kartavya-path-parade-boulevard-couple", "parent-child-balcony-parade", "couple-terrace-tiranga-balloons"],
   },
@@ -1505,10 +1353,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
       {
         href: "/guides/republic-day-ai-photo-prompts",
         label: "Republic Day AI Photo Prompts",
-      },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
       },
     ],
     relatedStyleIds: ["office-ethnic-day-saree-women", "courtyard-tricolour-flowers-women", "parent-child-school-function-hall"],
@@ -1522,10 +1366,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
         href: "/guides/republic-day-ai-photo-prompts",
         label: "Republic Day AI Photo Prompts",
       },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
-      },
     ],
     relatedStyleIds: ["couple-balcony-parade-viewing", "india-gate-dusk-portrait-men", "couple-terrace-tiranga-balloons"],
   },
@@ -1537,10 +1377,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
       {
         href: "/guides/republic-day-ai-photo-prompts",
         label: "Republic Day AI Photo Prompts",
-      },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
       },
     ],
     relatedStyleIds: ["community-flag-hoist-salute-men", "kartavya-path-parade-boulevard-couple", "office-ethnic-day-kurta-men"],
@@ -1554,10 +1390,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
         href: "/guides/republic-day-ai-photo-prompts",
         label: "Republic Day AI Photo Prompts",
       },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
-      },
     ],
     relatedStyleIds: ["parent-child-terrace-kites", "parent-child-balcony-parade", "family-parade-on-tv-living-room"],
   },
@@ -1570,10 +1402,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
         href: "/guides/republic-day-ai-photo-prompts",
         label: "Republic Day AI Photo Prompts",
       },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
-      },
     ],
     relatedStyleIds: ["parent-child-school-function-hall", "rooftop-tricolour-kites-women", "parent-child-balcony-parade"],
   },
@@ -1585,10 +1413,6 @@ Who it is for: anyone who wants a viral snowflake close-up winter portrait rathe
       {
         href: "/guides/republic-day-ai-photo-prompts",
         label: "Republic Day AI Photo Prompts",
-      },
-      {
-        href: "/guides/how-to-keep-face-same-in-gemini-ai",
-        label: "How to Keep Your Face the Same in Gemini",
       },
     ],
     relatedStyleIds: ["parent-child-school-function-hall", "couple-balcony-parade-viewing", "family-parade-on-tv-living-room"],
