@@ -181,10 +181,11 @@ describe("Republic Day guide catalog batch", () => {
         ),
         style.id,
       );
-      assert.ok(
+      assert.equal(
         override.guideLinks?.some(
           (link) => link.href === "/guides/how-to-keep-face-same-in-gemini-ai",
         ),
+        false,
         style.id,
       );
       assert.ok((override.relatedStyleIds?.length ?? 0) >= 2, style.id);
@@ -249,7 +250,7 @@ describe("Republic Day guide content", () => {
     assert.match(guide, /\/guides\/diwali-couple-ai-photo-editing-prompts/);
     assert.match(guide, /\/guides\/saree-ai-photo-prompts/);
     assert.match(guide, /\/guides\/outfit-change-ai-prompts/);
-    assert.match(guide, /\/guides\/how-to-keep-face-same-in-gemini-ai/);
+    assert.doesNotMatch(guide, /\/guides\/how-to-keep-face-same-in-gemini-ai/);
     assert.match(guide, /author: "Safat Tech"/);
     assert.doesNotMatch(guide, /[\u2013\u2014]/);
     assert.doesNotMatch(guide, /title: ".*[Gg]emini/);

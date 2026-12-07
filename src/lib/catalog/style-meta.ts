@@ -1,3 +1,4 @@
+import { publishedGuideLinks } from "@/lib/guides/footer-links";
 import { animeStyleIds } from "./seed-anime-styles";
 import { birthdayStyleIds } from "./seed-birthday-styles";
 import { boysStyleIds } from "./seed-boys-styles";
@@ -89,9 +90,20 @@ export function styleDisplayTitle(style: { id: string; title: string }): string 
   return override.h1 || override.title || style.title;
 }
 
-/** Full SEO override record when the style has one. */
+/**
+ * Full SEO override record when the style has one.
+ * `guideLinks` are resolved to published guides only so draft/unknown slugs
+ * never render as related-guide hrefs on style pages.
+ */
 export function styleSeoOverride(styleId: string): StyleSeoOverride | undefined {
-  return STYLE_SEO_OVERRIDES[styleId];
+  const override = STYLE_SEO_OVERRIDES[styleId];
+  if (!override?.guideLinks) return override;
+  const guideLinks = publishedGuideLinks(override.guideLinks);
+  if (guideLinks.length === override.guideLinks.length) return override;
+  return {
+    ...override,
+    guideLinks: guideLinks.length > 0 ? guideLinks : undefined,
+  };
 }
 
 /**

@@ -75,3 +75,17 @@ export function isPublishedGuideHref(href: string): boolean {
   if (!match?.[1]) return false;
   return published.has(decodeURIComponent(match[1]));
 }
+
+/**
+ * Drop draft or unknown guide hrefs so related-guide blocks never render a
+ * 404 link. Non-guide hrefs are kept unchanged.
+ */
+export function publishedGuideLinks<T extends { readonly href: string }>(
+  links: readonly T[],
+): T[] {
+  return links.filter((link) => {
+    const match = /^\/guides\/([^/?#]+)/.exec(link.href.trim());
+    if (!match) return true;
+    return isPublishedGuideHref(link.href);
+  });
+}
