@@ -32,6 +32,9 @@ describe("public catalog cache", () => {
     assert.doesNotMatch(selectConstants, /prompt_variants\s*\(\s*\*\s*\)/);
     assert.doesNotMatch(selectConstants, /result_blur_data_url/);
     assert.match(source, /listPublishedStyles\(\)\)\.find/);
+    // Seed-only batches (New Year / Republic Day) must still reach Explore + home.
+    assert.match(source, /mergePublishedCatalogStyles/);
+    assert.match(source, /non-published-style-slugs-v1/);
     // Merge detail heroes load blur one-style-at-a-time, not via the shared select.
     assert.match(source, /getPublishedStyleAmbientBlur/);
   });

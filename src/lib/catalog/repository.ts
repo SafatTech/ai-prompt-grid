@@ -178,6 +178,97 @@ const getCachedPublishedStylesPage = unstable_cache(
   },
 );
 
+/**
+ * Union DB published styles with the seed catalog so seed-only batches (for
+ * example New Year / Republic Day) still appear in Explore, homepage rails,
+ * and season banners when Supabase is configured but those rows were never
+ * inserted. Database rows win on slug overlap. Pass non-published DB slugs in
+ * `blockedSlugs` so draft / in_review / archived rows are not resurrected from
+ * seed.
+ */
+export function mergePublishedCatalogStyles(
+  primary: CatalogStyle[],
+  seed: CatalogStyle[] = getPublishedStyles(),
+  blockedSlugs: Iterable<string> = [],
+): CatalogStyle[] {
+  const blocked = new Set<string>();
+  for (const slug of blockedSlugs) {
+    const id = slug.trim();
+    if (id) blocked.add(id);
+  }
+
+  const bySlug = new Map<string, CatalogStyle>();
+  for (const style of seed) {
+    if (style.status !== "published") continue;
+    if (blocked.has(style.id)) continue;
+    bySlug.set(style.id, style);
+  }
+  for (const style of primary) {
+    if (style.status !== "published") continue;
+    bySlug.set(style.id, style);
+  }
+  return [...bySlug.values()].sort(compareSavedDesc);
+}
+
+/** PostgREST default max-rows is often 1000; page so we never undercount. */
+const NON_PUBLISHED_STYLE_PAGE_SIZE = 1_000;
+
+async function fetchNonPublishedStyleSlugs(): Promise<string[]> {
+  if (!isSupabaseConfigured()) return [];
+
+  try {
+    const supabase = createPublicSupabaseClient();
+    if (!supabase) return [];
+
+    const slugs: string[] = [];
+    let from = 0;
+    for (;;) {
+      const to = from + NON_PUBLISHED_STYLE_PAGE_SIZE - 1;
+      const { data, error } = await supabase
+        .from("styles")
+        .select("slug")
+        .neq("status", "published")
+        .order("slug", { ascending: true })
+        .range(from, to);
+
+      if (error) {
+        console.warn(
+          "[catalog] Non-published slug query failed; seed union may resurrect drafts.",
+          error.message,
+        );
+        return slugs;
+      }
+
+      const page = data ?? [];
+      for (const row of page) {
+        const slug =
+          row && typeof row === "object" && typeof (row as { slug?: unknown }).slug === "string"
+            ? (row as { slug: string }).slug.trim()
+            : "";
+        if (slug) slugs.push(slug);
+      }
+      if (page.length < NON_PUBLISHED_STYLE_PAGE_SIZE) break;
+      from += NON_PUBLISHED_STYLE_PAGE_SIZE;
+    }
+    return slugs;
+  } catch (err) {
+    console.warn(
+      "[catalog] Unexpected non-published slug error; seed union may resurrect drafts.",
+      err,
+    );
+    return [];
+  }
+}
+
+const getCachedNonPublishedStyleSlugs = unstable_cache(
+  fetchNonPublishedStyleSlugs,
+  ["non-published-style-slugs-v1"],
+  {
+    tags: [PUBLIC_CATALOG_CACHE_TAG],
+    revalidate: PUBLIC_DATA_REVALIDATE_SECONDS,
+  },
+);
+
 /** React cache also deduplicates concurrent callers in a single render. */
 export const listPublishedStyles = cache(async (): Promise<CatalogStyle[]> => {
   // Keep seed-only local/test use independent of Next's runtime cache context.
@@ -192,8 +283,9 @@ export const listPublishedStyles = cache(async (): Promise<CatalogStyle[]> => {
     if (page.sourceRowCount < PUBLIC_CATALOG_PAGE_SIZE) break;
   }
 
-  // Client-side tie-break keeps paging stable if one page used the seed fallback.
-  return [...bySlug.values()].sort(compareSavedDesc);
+  // Same union pattern as the sitemap: DB published rows win; seed fills gaps.
+  const blocked = await getCachedNonPublishedStyleSlugs();
+  return mergePublishedCatalogStyles([...bySlug.values()], getPublishedStyles(), blocked);
 });
 
 /**

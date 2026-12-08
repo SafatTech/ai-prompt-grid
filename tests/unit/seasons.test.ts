@@ -67,11 +67,15 @@ describe("activeSeason shortest-window preference", () => {
     assert.ok(
       nye.chips!.every((chip) => !/family/i.test(chip.label)),
     );
-    assert.deepEqual(nye.styleSlugs, [
+    assert.deepEqual(nye.styleSlugs.slice(0, 3), [
       "couple-rooftop-fireworks-skyline-nye",
       "burj-khalifa-dubai-led-countdown-nye-women",
       "black-suit-countdown-clock-men",
     ]);
+    assert.ok(
+      nye.styleSlugs.length >= 7,
+      "extra New Year slugs fill the mobile strip before weak query matches",
+    );
   });
 
   it("picks Republic Day over the wider wedding window on Jan 15-27 2027", () => {

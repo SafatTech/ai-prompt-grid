@@ -152,10 +152,35 @@ export function styleSearchHaystack(style: CatalogStyle): string {
     .toLowerCase();
 }
 
+/**
+ * True when `term` appears as a whole token in `haystack`.
+ * Boundaries are any non-alphanumeric character (spaces, hyphens in slugs,
+ * punctuation), so "year" does not match inside "yearbook", while "yearbook"
+ * still matches `90s-yearbook-crew`.
+ */
+export function haystackContainsSearchTerm(haystack: string, term: string): boolean {
+  if (!term) return false;
+  let from = 0;
+  while (from <= haystack.length) {
+    const idx = haystack.indexOf(term, from);
+    if (idx === -1) return false;
+    const before = idx === 0 ? "" : haystack[idx - 1]!;
+    const afterIdx = idx + term.length;
+    const after = afterIdx >= haystack.length ? "" : haystack[afterIdx]!;
+    const beforeOk = !before || !/[a-z0-9]/i.test(before);
+    const afterOk = !after || !/[a-z0-9]/i.test(after);
+    if (beforeOk && afterOk) return true;
+    from = idx + 1;
+  }
+  return false;
+}
+
 function matchesSearchTokens(haystack: string, tokens: string[]): boolean {
   if (tokens.length === 0) return true;
   return tokens.every((token) =>
-    searchTermsForToken(token).some((term) => haystack.includes(term)),
+    searchTermsForToken(token).some((term) =>
+      haystackContainsSearchTerm(haystack, term),
+    ),
   );
 }
 
