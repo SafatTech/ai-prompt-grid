@@ -222,15 +222,25 @@ export const SEASONS: Season[] = [
     body: "Countdown landmarks, midnight party glam and rooftop fireworks that keep every face true.",
     ctaGuide: "/guides/new-year-ai-photo-prompts",
     ctaCategoryQuery: "New Year",
+    // Keep the first three for desktop panes; extra slugs fill the mobile strip
+    // before query matches (e.g. yearbook titles that contain "year").
     styleSlugs: [
       "couple-rooftop-fireworks-skyline-nye",
       "burj-khalifa-dubai-led-countdown-nye-women",
       "black-suit-countdown-clock-men",
+      "times-square-ball-drop-countdown-nye-men",
+      "mumbai-marine-drive-fireworks-couple-nye",
+      "eiffel-tower-paris-new-year-crowd-nye-women",
+      "midnight-blue-nye-party-glam-women",
     ],
     styleLabels: {
       "couple-rooftop-fireworks-skyline-nye": "Rooftop fireworks couple",
       "burj-khalifa-dubai-led-countdown-nye-women": "Burj Khalifa countdown",
       "black-suit-countdown-clock-men": "Black suit countdown",
+      "times-square-ball-drop-countdown-nye-men": "Times Square countdown",
+      "mumbai-marine-drive-fireworks-couple-nye": "Marine Drive fireworks",
+      "eiffel-tower-paris-new-year-crowd-nye-women": "Eiffel Tower countdown",
+      "midnight-blue-nye-party-glam-women": "Midnight party glam",
     },
     chips: [
       { label: "Couple", q: "New Year couple", icon: "couple" },
