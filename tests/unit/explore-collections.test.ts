@@ -9,8 +9,10 @@ import {
 import {
   buildExploreHeroSlides,
   buildExplorePromoBanners,
+  buildExploreSeasonGuideBanner,
   buildNewHeroContent,
   dedupeHeroPillsAndChips,
+  NEW_YEAR_GUIDE_BANNER_IMAGE,
 } from "../../src/lib/catalog/explore-hero";
 import { getPublishedStyles } from "../../src/lib/catalog/styles";
 import type { CatalogStyle } from "../../src/lib/catalog/types";
@@ -24,13 +26,14 @@ function withPub(
 }
 
 describe("explore collections + hero", () => {
-  it("builds Trending/New/Sari/Diwali/Winter/Birthday from the live catalog", () => {
+  it("builds Trending/New/Sari/Diwali/New Year/Winter/Birthday from the live catalog", () => {
     const styles = getPublishedStyles();
     for (const key of [
       "Trending",
       "New",
       "Sari",
       "Diwali",
+      "New Year",
       "Winter",
       "Birthday",
     ] as const) {
@@ -106,7 +109,7 @@ describe("explore collections + hero", () => {
   it("derives New hero copy from newest style themes without dash punctuation", () => {
     const newest = selectNewCollection(getPublishedStyles(), 24);
     const content = buildNewHeroContent(newest);
-    assert.match(content.lede, /Cinematic/i);
+    assert.match(content.lede, /New Year/i);
     assert.doesNotMatch(content.lede, /Diwali|Sari/i);
     assert.equal(/[—–]/.test(content.lede), false);
     assert.equal(/[—–]/.test(content.blurb), false);
@@ -152,15 +155,27 @@ describe("explore collections + hero", () => {
     }
     const neu = slides.find((slide) => slide.key === "New");
     assert.ok(neu);
-    assert.match(neu!.lede, /Cinematic/i);
-    assert.ok(neu!.tags.some((tag) => /Cinematic/i.test(tag.label)));
+    assert.match(neu!.lede, /New Year/i);
+    assert.ok(neu!.tags.some((tag) => /New Year/i.test(tag.label)));
     assert.ok(!/Diwali|Snowflake|Sari/i.test(neu!.lede));
+
+    const nyeSlide = slides.find((slide) => slide.key === "New Year");
+    assert.ok(nyeSlide);
+    assert.ok(nyeSlide!.count >= 2);
+    assert.match(nyeSlide!.lede, /New Year 2027/i);
 
     const banners = buildExplorePromoBanners(styles);
     const newBanner = banners.find((banner) => banner.key === "New");
     assert.ok(newBanner);
-    assert.match(newBanner!.blurb, /Cinematic/i);
+    assert.match(newBanner!.blurb, /New Year/i);
     assert.equal(/[—–]/.test(newBanner!.blurb), false);
+
+    const seasonBanner = buildExploreSeasonGuideBanner();
+    assert.equal(seasonBanner.href, "/guides/new-year-ai-photo-prompts");
+    assert.match(seasonBanner.imageUrl, /result-335\.webp/);
+    assert.match(NEW_YEAR_GUIDE_BANNER_IMAGE, /result-335\.webp/);
+    assert.equal(/[—–]/.test(seasonBanner.title), false);
+    assert.equal(/[—–]/.test(seasonBanner.blurb), false);
   });
 
   it("dedupes matching pill and quick-chip labels", () => {

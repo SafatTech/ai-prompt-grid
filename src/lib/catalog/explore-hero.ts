@@ -150,6 +150,32 @@ export const EXPLORE_HERO_DEFS: readonly ExploreHeroSlideDef[] = [
     ],
   },
   {
+    key: "New Year",
+    kicker: "Category",
+    mood: "new-year",
+    cta: "Browse New Year styles",
+    lede: "Fireworks, countdown landmarks, and party glam for New Year 2027, with couple and solo looks ready to copy.",
+    tags: [
+      { label: "Fireworks", band: "top", tone: "violet" },
+      { label: "Countdown", band: "top", tone: "amber" },
+      { label: "Couple", band: "top", tone: "rose" },
+      { label: "Party", band: "bottom", tone: "sky" },
+      { label: "Rooftop", band: "bottom", tone: "teal" },
+      {
+        label: "styles",
+        filter: "New Year",
+        band: "bottom",
+        countish: true,
+        tone: "lime",
+      },
+    ],
+    quick: [
+      { label: "New", key: "New" },
+      { label: "Cinematic", key: "Cinematic" },
+      { label: "Winter", key: "Winter" },
+    ],
+  },
+  {
     key: "Winter",
     kicker: "Category",
     mood: "winter",
@@ -211,6 +237,9 @@ function themeLabelForStyle(style: CatalogStyle): string | null {
   const hay = styleHaystack(style);
   if (/\bsaree\b|\bsari\b|\bsarees\b/.test(hay)) return "Sari";
   if (/\bdiwali\b|\bdiya\b|\brangoli\b|\bphuljhadi\b/.test(hay)) return "Diwali";
+  if (/\bnew[- ]?year\b|\bnye\b|\bcountdown clock\b|\bgold foil balloon/.test(hay)) {
+    return "New Year";
+  }
   if (/\bwinter\b|\bsnowfall\b|\bsnow\b|\bfoggy\b|\bshawl\b/.test(hay)) return "Winter";
   if (/\bbirthday\b/.test(hay)) return "Birthday";
   return null;
@@ -437,6 +466,34 @@ export type ExplorePromoBanner = {
   count: number;
   thumbs: Array<{ id: string; result: string; title: string }>;
 };
+
+/** Couple Rooftop Fireworks Skyline result (seed editorial result-335). */
+export const NEW_YEAR_GUIDE_BANNER_IMAGE =
+  "https://rbmirzmppbytorbhncxj.supabase.co/storage/v1/object/public/catalog-public/seed/catalog/editorial/result-335.webp";
+
+export type ExploreSeasonGuideBanner = {
+  href: string;
+  badge: string;
+  title: string;
+  blurb: string;
+  cta: string;
+  imageUrl: string;
+  imageAlt: string;
+};
+
+/** Seasonal guide promo for Explore (New Year 2027). */
+export function buildExploreSeasonGuideBanner(): ExploreSeasonGuideBanner {
+  return {
+    href: "/guides/new-year-ai-photo-prompts",
+    badge: "New Year 2027",
+    title: "New Year 2027 AI Photo Prompts: fireworks, party and couple looks",
+    blurb: "Rooftop fireworks, countdown landmarks and midnight party glam.",
+    cta: "Open the New Year guide",
+    imageUrl: resolveCatalogMediaUrl(NEW_YEAR_GUIDE_BANNER_IMAGE),
+    imageAlt:
+      "Couple Rooftop Fireworks Skyline AI Photo Prompt: formal New Year couple on a midnight rooftop under gold and silver fireworks",
+  };
+}
 
 export function buildExplorePromoBanners(
   published: CatalogStyle[],

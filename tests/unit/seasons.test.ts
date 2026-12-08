@@ -34,17 +34,31 @@ describe("activeSeason shortest-window preference", () => {
     assert.equal(activeSeason(atKarachiNoon("2026-11-01"))?.id, "diwali-2026");
   });
 
-  it("gives Christmas and New Year their own days (Wedding does not cover them)", () => {
-    assert.equal(activeSeason(atKarachiNoon("2026-12-14"))?.id, "wedding-2026-a");
-    assert.equal(activeSeason(atKarachiNoon("2026-12-15"))?.id, "christmas-2026");
-    assert.equal(activeSeason(atKarachiNoon("2026-12-26"))?.id, "christmas-2026");
+  it("gives New Year the homepage banner from Dec 7 (Wedding does not cover it)", () => {
+    assert.equal(activeSeason(atKarachiNoon("2026-12-06"))?.id, "wedding-2026-a");
+    assert.equal(activeSeason(atKarachiNoon("2026-12-07"))?.id, "new-year-2027");
+    assert.equal(activeSeason(atKarachiNoon("2026-12-14"))?.id, "new-year-2027");
+    assert.equal(activeSeason(atKarachiNoon("2026-12-15"))?.id, "new-year-2027");
+    assert.equal(activeSeason(atKarachiNoon("2026-12-26"))?.id, "new-year-2027");
     assert.equal(activeSeason(atKarachiNoon("2026-12-27"))?.id, "new-year-2027");
     assert.equal(activeSeason(atKarachiNoon("2027-01-03"))?.id, "new-year-2027");
     assert.equal(activeSeason(atKarachiNoon("2027-01-04"))?.id, "wedding-2026-b");
 
+    const christmas = SEASONS.find((s) => s.id === "christmas-2026");
+    assert.ok(christmas);
+    assert.ok(
+      christmas.start > christmas.end,
+      "Christmas calendar window stays closed so New Year owns the banner",
+    );
+    assert.equal(christmas.ctaGuide, "/guides/christmas-ai-photo-prompts");
+
     const nye = SEASONS.find((s) => s.id === "new-year-2027");
     assert.ok(nye);
     assert.equal(nye.ctaGuide, "/guides/new-year-ai-photo-prompts");
+    assert.equal(
+      nye.title,
+      "New Year 2027 AI Photo Prompts: fireworks, party and couple looks",
+    );
     assert.doesNotMatch(nye.eyebrow, /[\u2013\u2014]/);
     assert.doesNotMatch(nye.title, /[\u2013\u2014]/);
     assert.doesNotMatch(nye.body, /[\u2013\u2014]/);
@@ -54,8 +68,8 @@ describe("activeSeason shortest-window preference", () => {
       nye.chips!.every((chip) => !/family/i.test(chip.label)),
     );
     assert.deepEqual(nye.styleSlugs, [
-      "burj-khalifa-dubai-led-countdown-nye-women",
       "couple-rooftop-fireworks-skyline-nye",
+      "burj-khalifa-dubai-led-countdown-nye-women",
       "black-suit-countdown-clock-men",
     ]);
   });

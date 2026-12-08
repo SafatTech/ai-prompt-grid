@@ -164,18 +164,20 @@ export const SEASONS: Season[] = [
       "Ghibli",
       "80s retro",
     ],
-    next: "Christmas",
+    next: "New Year",
   },
   {
     id: "christmas-2026",
+    // Calendar window closed early so New Year 2027 owns the homepage banner.
+    // Christmas styles and /guides/christmas-ai-photo-prompts stay linked elsewhere.
     start: "2026-12-15",
-    end: "2026-12-26",
+    end: "2026-12-14",
     festivalDate: "2026-12-25",
     theme: "rose",
     eyebrow: "FESTIVAL COLLECTION · CHRISTMAS 2026",
     heroEyebrow: "Christmas prompts are live",
     title: "Christmas looks for couples, kids, and family",
-    body: "Tree nights, gift exchanges, and fireside portraits — tested prompts that keep every face true.",
+    body: "Tree nights, gift exchanges, and fireside portraits. Tested prompts that keep every face true.",
     ctaGuide: "/guides/christmas-ai-photo-prompts",
     ctaCategoryQuery: "Christmas",
     styleSlugs: [
@@ -210,24 +212,24 @@ export const SEASONS: Season[] = [
   },
   {
     id: "new-year-2027",
-    start: "2026-12-27",
+    start: "2026-12-07",
     end: "2027-01-03",
     festivalDate: "2027-01-01",
     theme: "indigo",
     eyebrow: "SEASONAL · NEW YEAR 2027",
     heroEyebrow: "New Year looks are live",
-    title: "Fireworks, countdown and party portraits",
-    body: "Famous-place countdowns, midnight party glam and couple fireworks looks that keep every face recognizable.",
+    title: "New Year 2027 AI Photo Prompts: fireworks, party and couple looks",
+    body: "Countdown landmarks, midnight party glam and rooftop fireworks that keep every face true.",
     ctaGuide: "/guides/new-year-ai-photo-prompts",
     ctaCategoryQuery: "New Year",
     styleSlugs: [
-      "burj-khalifa-dubai-led-countdown-nye-women",
       "couple-rooftop-fireworks-skyline-nye",
+      "burj-khalifa-dubai-led-countdown-nye-women",
       "black-suit-countdown-clock-men",
     ],
     styleLabels: {
-      "burj-khalifa-dubai-led-countdown-nye-women": "Burj Khalifa countdown",
       "couple-rooftop-fireworks-skyline-nye": "Rooftop fireworks couple",
+      "burj-khalifa-dubai-led-countdown-nye-women": "Burj Khalifa countdown",
       "black-suit-countdown-clock-men": "Black suit countdown",
     },
     chips: [

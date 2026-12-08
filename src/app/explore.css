@@ -231,6 +231,12 @@
     radial-gradient(ellipse 48% 44% at 16% 88%, rgba(160, 36, 24, 0.36), transparent 70%);
 }
 
+.explore-v5 .hero-slide[data-mood="new-year"] .hero-tint {
+  background:
+    radial-gradient(ellipse 65% 55% at 78% 34%, rgba(180, 140, 255, 0.42), transparent 68%),
+    radial-gradient(ellipse 48% 44% at 16% 88%, rgba(255, 176, 72, 0.28), transparent 70%);
+}
+
 .explore-v5 .hero-slide[data-mood="winter"] .hero-tint {
   background:
     radial-gradient(ellipse 65% 55% at 78% 34%, rgba(150, 200, 240, 0.4), transparent 68%),
@@ -779,6 +785,97 @@ button.explore-v5 .float-tag,
   align-self: stretch;
   background: var(--line-strong);
   margin: 4px 2px;
+}
+
+/* Seasonal guide banner (New Year) */
+.explore-v5 .season-guide-banner-wrap {
+  max-width: var(--explore-max);
+  margin: 0 auto;
+  padding: 16px var(--explore-pad-x) 0;
+}
+
+.explore-v5 .season-guide-banner {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.2fr);
+  gap: 0;
+  min-height: 168px;
+  overflow: hidden;
+  border-radius: var(--radius);
+  border: 1px solid #9a7bff44;
+  background: linear-gradient(128deg, #120a28 0%, #24124a 48%, #3a1840 100%);
+  color: inherit;
+  text-decoration: none;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+}
+
+.explore-v5 .season-guide-banner:hover {
+  border-color: #c4b0ff66;
+}
+
+.explore-v5 .season-guide-banner-media {
+  position: relative;
+  min-height: 168px;
+  overflow: hidden;
+}
+
+.explore-v5 .season-guide-banner-media img {
+  object-position: 50% 28%;
+}
+
+.explore-v5 .season-guide-banner-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 8px;
+  padding: 18px 20px 18px 18px;
+  min-width: 0;
+}
+
+.explore-v5 .badge-season {
+  background: #e8ddff;
+  color: #2a1450;
+}
+
+.explore-v5 .season-guide-banner-title {
+  display: block;
+  font-size: 1.15rem;
+  font-weight: 750;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  color: #f6f2ff;
+}
+
+.explore-v5 .season-guide-banner-blurb {
+  display: block;
+  font-size: 0.84rem;
+  color: #d9d0f0;
+  opacity: 0.92;
+}
+
+.explore-v5 .season-guide-banner-go {
+  margin-top: 4px;
+  pointer-events: none;
+}
+
+@media (max-width: 699px) {
+  .explore-v5 .season-guide-banner {
+    grid-template-columns: 1fr;
+  }
+
+  .explore-v5 .season-guide-banner-media {
+    min-height: 180px;
+    aspect-ratio: 4 / 3;
+  }
+
+  .explore-v5 .season-guide-banner-copy {
+    padding: 16px 16px 18px;
+  }
+
+  .explore-v5 .season-guide-banner-title {
+    font-size: 1.05rem;
+  }
 }
 
 /* Promo banners */

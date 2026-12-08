@@ -11,6 +11,7 @@ import {
 import { useRouter } from "next/navigation";
 import { ExploreHero } from "@/components/explore/explore-hero";
 import { ExplorePromoBanners } from "@/components/explore/explore-promo-banners";
+import { ExploreSeasonGuideBanner } from "@/components/explore/explore-season-guide-banner";
 import { ExploreUrlSync } from "@/components/explore/explore-url-sync";
 import {
   ExploreWallCard,
@@ -25,6 +26,7 @@ import {
 import type {
   ExploreHeroSlide,
   ExplorePromoBanner,
+  ExploreSeasonGuideBanner as SeasonGuideBannerData,
 } from "@/lib/catalog/explore-hero";
 import {
   exploreListingHeading,
@@ -59,6 +61,7 @@ type Props = {
   heading: string;
   heroSlides: ExploreHeroSlide[];
   banners: ExplorePromoBanner[];
+  seasonGuideBanner: SeasonGuideBannerData;
   hotIds: string[];
   newIds: string[];
   categories: string[];
@@ -95,6 +98,7 @@ export function ExploreClient({
   heading: ssrHeading,
   heroSlides,
   banners,
+  seasonGuideBanner,
   hotIds,
   newIds,
   categories,
@@ -782,6 +786,8 @@ export function ExploreClient({
           </div>
         </div>
       </div>
+
+      <ExploreSeasonGuideBanner banner={seasonGuideBanner} />
 
       <ExplorePromoBanners banners={banners} onFilter={setQuickFilter} />
 

@@ -9,6 +9,7 @@ import {
 import {
   buildExploreHeroSlides,
   buildExplorePromoBanners,
+  buildExploreSeasonGuideBanner,
 } from "@/lib/catalog/explore-hero";
 import {
   EXPLORE_PAGE_SIZE,
@@ -35,6 +36,7 @@ export async function ExplorePageView({ offsetParam }: Props = {}) {
   const sets = buildExploreCollectionSets(styles);
   const heroSlides = buildExploreHeroSlides(styles);
   const banners = buildExplorePromoBanners(styles);
+  const seasonGuideBanner = buildExploreSeasonGuideBanner();
 
   const params = new URLSearchParams();
   const raw = Array.isArray(offsetParam) ? offsetParam[0] : offsetParam;
@@ -86,6 +88,7 @@ export async function ExplorePageView({ offsetParam }: Props = {}) {
       heading={exploreListingHeading()}
       heroSlides={heroSlides}
       banners={banners}
+      seasonGuideBanner={seasonGuideBanner}
       hotIds={hotIds}
       newIds={newIds}
       categories={categories}

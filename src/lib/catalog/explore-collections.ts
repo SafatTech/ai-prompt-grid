@@ -12,6 +12,7 @@ export const EXPLORE_COLLECTION_KEYS = [
   "New",
   "Sari",
   "Diwali",
+  "New Year",
   "Winter",
   "Birthday",
 ] as const;
@@ -35,6 +36,8 @@ const COLLECTION_MATCHERS: Record<
 > = {
   Sari: (hay) => /\bsaree\b|\bsari\b|\bsarees\b/.test(hay),
   Diwali: (hay) => /\bdiwali\b|\bdiya\b|\brangoli\b|\bphuljhadi\b/.test(hay),
+  "New Year": (hay) =>
+    /\bnew[- ]?year\b|\bnye\b|\bcountdown clock\b|\bgold foil balloon/.test(hay),
   Winter: (hay) => /\bwinter\b|\bsnowfall\b|\bsnow\b|\bfoggy\b|\bshawl\b/.test(hay),
   Birthday: (hay) => /\bbirthday\b/.test(hay),
 };
