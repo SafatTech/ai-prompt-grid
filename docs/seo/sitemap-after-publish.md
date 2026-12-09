@@ -15,6 +15,7 @@
 2. Wait up to **5 minutes** for ISR, or trigger an on-demand revalidation of `/sitemap.xml` (e.g. `revalidatePath("/sitemap.xml")` from an admin publish hook, or redeploy).
 3. Spot-check: `curl -s https://aipromptgrid.com/sitemap.xml | grep -c '/styles/'` should match the published count (~284+), and character slugs such as `desert-warrior-prince-ai-photo-prompt` / `dark-fantasy-armored-knight-ai-photo-prompt` must appear.
 4. Resubmit the sitemap in Google Search Console if the URL set grew substantially.
+5. For Bing / IndexNow, submit **only the new or changed URLs** (not the whole sitemap) via `npm run indexnow` — see `docs/seo/indexnow.md`.
 
 ## Ops notes
 
