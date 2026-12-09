@@ -5,6 +5,8 @@ import { describe, it } from "node:test";
 import {
   INDEXNOW_KEY_FILE,
   extractSitemapUrls,
+  normalizeUrlList,
+  parseArgs,
 } from "../../scripts/indexnow-submit";
 
 describe("IndexNow submit helpers", () => {
@@ -28,5 +30,55 @@ describe("IndexNow submit helpers", () => {
       "https://aipromptgrid.com/guides/birthday-ai-photo-prompts",
       "https://aipromptgrid.com/guides/how-to-merge-two-photos-in-gemini",
     ]);
+  });
+
+  it("parses change-only CLI flags without implying a sitemap ping", () => {
+    assert.deepEqual(parseArgs(["--url", "/guides/a", "--dry-run"]), {
+      dryRun: true,
+      urls: ["/guides/a"],
+      urlsFile: undefined,
+      sitemap: undefined,
+    });
+    assert.deepEqual(parseArgs(["--sitemap"]), {
+      dryRun: false,
+      urls: [],
+      urlsFile: undefined,
+      sitemap: "",
+    });
+    assert.deepEqual(
+      parseArgs(["--urls-file", "tmp/urls.txt", "--sitemap", "https://aipromptgrid.com/sitemap.xml"]),
+      {
+        dryRun: false,
+        urls: [],
+        urlsFile: "tmp/urls.txt",
+        sitemap: "https://aipromptgrid.com/sitemap.xml",
+      },
+    );
+  });
+
+  it("normalizes relative paths and rejects foreign hosts", () => {
+    assert.deepEqual(
+      normalizeUrlList(
+        [
+          "/guides/birthday-ai-photo-prompts",
+          "https://aipromptgrid.com/styles/example/",
+          "# comment",
+          "",
+        ],
+        "https://aipromptgrid.com",
+      ),
+      [
+        "https://aipromptgrid.com/guides/birthday-ai-photo-prompts",
+        "https://aipromptgrid.com/styles/example",
+      ],
+    );
+    assert.throws(
+      () =>
+        normalizeUrlList(
+          ["https://evil.example/x"],
+          "https://aipromptgrid.com",
+        ),
+      /host must be aipromptgrid.com/,
+    );
   });
 });

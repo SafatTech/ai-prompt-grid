@@ -30,6 +30,7 @@ Open [http://localhost:3000](http://localhost:3000).
 | `npm run test:e2e` | Playwright e2e |
 | `npm run db:seed` | Upsert catalog seed into Supabase (needs service role) |
 | `npm run db:seed:missing` | Insert only missing seed styles (no deletes / rewrites / uploads) |
+| `npm run indexnow` | Submit **changed** URLs to IndexNow (manual; see `docs/seo/indexnow.md`) |
 
 ## Repository layout
 
@@ -63,6 +64,7 @@ tests/unit/              Unit tests
 | Quality plan | `docs/engineering/quality-plan.md` |
 | Analytics | `docs/engineering/analytics-events.md` |
 | Deployment | `docs/engineering/deployment-plan.md` |
+| IndexNow (Bing) | `docs/seo/indexnow.md` |
 | Supabase setup | `docs/engineering/supabase-setup.md` |
 | Phase 5 status | `docs/PHASE_5_STATUS.md` |
 | Phase 6 status | `docs/PHASE_6_STATUS.md` |

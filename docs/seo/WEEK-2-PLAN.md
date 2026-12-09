@@ -103,7 +103,7 @@ Top of funnel from catalog: intimate cinematic, modern virtual staging, anime sq
 
 - [ ] Add & verify site (or import from GSC).
 - [ ] Submit same sitemap URL.
-- [ ] (Optional later) IndexNow key for faster Bing/AI discovery — not required for Week 2 day-1.
+- [x] IndexNow key + manual submit script — see `docs/seo/indexnow.md` (submit only changed URLs).
 
 ### Pre-submit smoke (production)
 

@@ -1,11 +1,15 @@
 /**
- * Submit sitemap URLs to IndexNow (Bing and other participating engines).
+ * Submit changed URLs to IndexNow (Bing and other participating engines).
  *
- * Manual only — not wired into `next build`. Run after publish:
- *   npm run indexnow
- *   npm run indexnow -- --dry-run
+ * Manual only — not wired into `next build` or CI. Run after you publish or
+ * remove pages; pass only the URLs that actually changed.
  *
- * Key file: public/<key>.txt (must be served at https://host/<key>.txt).
+ *   npm run indexnow -- --url https://aipromptgrid.com/guides/example
+ *   npm run indexnow -- --url /guides/a --url /styles/b --dry-run
+ *   npm run indexnow -- --urls-file tmp/changed-urls.txt
+ *   npm run indexnow -- --sitemap   # opt-in: every URL in /sitemap.xml
+ *
+ * Key file: public/<key>.txt (served at https://host/<key>.txt).
  * Override host/key with INDEXNOW_HOST / INDEXNOW_KEY or NEXT_PUBLIC_APP_URL.
  */
 import { readFile } from "node:fs/promises";
@@ -25,17 +29,41 @@ type SubmitOptions = {
   dryRun: boolean;
 };
 
-function parseArgs(argv: string[]): { dryRun: boolean; sitemapUrl?: string } {
+export type ParsedArgs = {
+  dryRun: boolean;
+  urls: string[];
+  urlsFile?: string;
+  /** When set (possibly empty string), load URLs from the sitemap. */
+  sitemap?: string;
+};
+
+export function parseArgs(argv: string[]): ParsedArgs {
   let dryRun = false;
-  let sitemapUrl: string | undefined;
+  const urls: string[] = [];
+  let urlsFile: string | undefined;
+  let sitemap: string | undefined;
+  let wantSitemap = false;
+
   for (let i = 0; i < argv.length; i++) {
     const arg = argv[i];
-    if (arg === "--dry-run") dryRun = true;
-    else if (arg === "--sitemap" && argv[i + 1]) {
-      sitemapUrl = argv[++i];
+    if (arg === "--dry-run") {
+      dryRun = true;
+    } else if (arg === "--url" && argv[i + 1]) {
+      urls.push(argv[++i]!);
+    } else if (arg === "--urls-file" && argv[i + 1]) {
+      urlsFile = argv[++i];
+    } else if (arg === "--sitemap") {
+      wantSitemap = true;
+      if (argv[i + 1] && !argv[i + 1]!.startsWith("--")) {
+        sitemap = argv[++i];
+      } else {
+        sitemap = "";
+      }
     }
   }
-  return { dryRun, sitemapUrl };
+
+  if (!wantSitemap) sitemap = undefined;
+  return { dryRun, urls, urlsFile, sitemap };
 }
 
 function originFromEnv(): string {
@@ -60,6 +88,39 @@ export function extractSitemapUrls(xml: string): string[] {
     m[1]!.trim(),
   );
   return [...new Set(locs.filter((url) => /^https?:\/\//i.test(url)))];
+}
+
+/** Resolve CLI / file entries to absolute http(s) URLs on `origin`. */
+export function normalizeUrlList(entries: string[], origin: string): string[] {
+  const originUrl = new URL(origin);
+  const out: string[] = [];
+  for (const raw of entries) {
+    const trimmed = raw.trim();
+    if (!trimmed || trimmed.startsWith("#")) continue;
+    let absolute: URL;
+    try {
+      absolute = trimmed.startsWith("/")
+        ? new URL(trimmed, originUrl)
+        : new URL(trimmed);
+    } catch {
+      throw new Error(`Invalid URL: ${trimmed}`);
+    }
+    if (absolute.protocol !== "http:" && absolute.protocol !== "https:") {
+      throw new Error(`URL must be http(s): ${trimmed}`);
+    }
+    if (absolute.host !== originUrl.host) {
+      throw new Error(
+        `URL host must be ${originUrl.host} (got ${absolute.host}): ${trimmed}`,
+      );
+    }
+    // Prefer no trailing slash except for bare origin (pathname "/").
+    const normalized =
+      absolute.pathname === "/"
+        ? absolute.origin
+        : `${absolute.origin}${absolute.pathname.replace(/\/$/, "")}${absolute.search}${absolute.hash}`;
+    out.push(normalized);
+  }
+  return [...new Set(out)];
 }
 
 async function resolveKey(origin: string): Promise<{ key: string; keyLocation: string }> {
@@ -140,25 +201,67 @@ async function submitBatch(opts: SubmitOptions, batch: string[]): Promise<void> 
   console.log(`[indexnow] submitted ${batch.length} URL(s) → HTTP ${res.status}`);
 }
 
+async function collectUrls(
+  args: ParsedArgs,
+  origin: string,
+): Promise<string[]> {
+  const collected: string[] = [];
+
+  if (args.urls.length > 0) {
+    collected.push(...normalizeUrlList(args.urls, origin));
+  }
+
+  if (args.urlsFile) {
+    const text = await readFile(args.urlsFile, "utf8");
+    const lines = text.split(/\r?\n/);
+    collected.push(...normalizeUrlList(lines, origin));
+  }
+
+  if (args.sitemap !== undefined) {
+    const sitemapUrl =
+      args.sitemap.trim() || `${origin}/sitemap.xml`;
+    console.log(`[indexnow] sitemap=${sitemapUrl}`);
+    collected.push(...(await loadUrls(sitemapUrl)));
+  }
+
+  return [...new Set(collected)];
+}
+
+function usage(): string {
+  return [
+    "Usage:",
+    "  npm run indexnow -- --url <absolute-or-/path> [--url ...]",
+    "  npm run indexnow -- --urls-file <path>",
+    "  npm run indexnow -- --sitemap [sitemap-url]",
+    "  add --dry-run to print batches without POSTing",
+  ].join("\n");
+}
+
 async function main(): Promise<void> {
-  const { dryRun, sitemapUrl: sitemapOverride } = parseArgs(process.argv.slice(2));
+  const args = parseArgs(process.argv.slice(2));
+  const hasExplicit =
+    args.urls.length > 0 || Boolean(args.urlsFile) || args.sitemap !== undefined;
+  if (!hasExplicit) {
+    throw new Error(
+      `Pass the URLs that changed (do not rely on a full-sitemap ping by default).\n${usage()}`,
+    );
+  }
+
   const origin = originFromEnv();
   const host = process.env.INDEXNOW_HOST?.trim() || hostFromOrigin(origin);
-  const sitemapUrl = sitemapOverride ?? `${origin}/sitemap.xml`;
   const { key, keyLocation } = await resolveKey(origin);
 
   console.log(`[indexnow] host=${host}`);
   console.log(`[indexnow] keyLocation=${keyLocation}`);
-  console.log(`[indexnow] sitemap=${sitemapUrl}`);
-  if (dryRun) console.log("[indexnow] dry-run (no POST)");
+  if (args.dryRun) console.log("[indexnow] dry-run (no POST)");
 
-  const urls = await loadUrls(sitemapUrl);
+  const urls = await collectUrls(args, origin);
   if (urls.length === 0) {
-    throw new Error("Sitemap contained no URLs.");
+    throw new Error("No URLs to submit.");
   }
-  console.log(`[indexnow] ${urls.length} URL(s) from sitemap`);
+  console.log(`[indexnow] ${urls.length} URL(s) queued`);
 
-  const opts: SubmitOptions = { host, key, keyLocation, dryRun };
+  const opts: SubmitOptions = { host, key, keyLocation, dryRun: args.dryRun };
   for (const batch of chunk(urls, BATCH_SIZE)) {
     await submitBatch(opts, batch);
   }
